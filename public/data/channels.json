@@ -2425,7 +2425,7 @@
       "id": "4FunTV.pl",
       "name": "4 Fun TV",
       "logo": null,
-      "url": "https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8",
+      "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
       "country": "Poland",
       "countryCode": "PL",
       "language_primary": null,
@@ -11287,6 +11287,24 @@
       "owners": []
     },
     {
+      "id": "AmenuveveTV.gh",
+      "name": "Amenuveve TV",
+      "logo": null,
+      "url": "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8",
+      "country": "Ghana",
+      "countryCode": "GH",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Religioso"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "AmericaEstereoGuayaquil.ec",
       "name": "America Estereo Guayaquil",
       "logo": null,
@@ -16452,24 +16470,6 @@
       "owners": [
         "North Khorasan Radio and Television"
       ]
-    },
-    {
-      "id": "Atreseries.es",
-      "name": "Atreseries",
-      "logo": null,
-      "url": "https://ignac16.github.io/voxel-tv-streams/a3s.mpd",
-      "country": "Spain",
-      "countryCode": "ES",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "series",
-      "categories": [
-        "Series"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "AtrinaTV.ir",
@@ -33193,7 +33193,7 @@
       "id": "CanalPlus.fr",
       "name": "Canal+",
       "logo": null,
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de",
+      "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de",
       "country": "France",
       "countryCode": "FR",
       "language_primary": null,
@@ -33267,6 +33267,26 @@
       "network": null,
       "owners": [
         "Canal+ Group"
+      ]
+    },
+    {
+      "id": "CanalPlusGolf.at",
+      "name": "Canal+ Golf",
+      "logo": null,
+      "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
+      "country": "Austria",
+      "countryCode": "AT",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Canal+"
       ]
     },
     {
@@ -47559,6 +47579,24 @@
       "owners": []
     },
     {
+      "id": "DaabaaruTV.bj",
+      "name": "Daabaaru TV",
+      "logo": null,
+      "url": "https://tv.daabaaru.bj/hls/live.m3u8",
+      "country": "Benin",
+      "countryCode": "BJ",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "DaAi1.tw",
       "name": "DaAi 1",
       "logo": null,
@@ -59531,10 +59569,53 @@
       ]
     },
     {
+      "id": "ESPN4LatinAmerica.us",
+      "name": "ESPN 4 Latin America",
+      "logo": null,
+      "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
+      "country": "United States",
+      "countryCode": "US",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
+      ],
+      "altNames": [
+        "ESPN 4 Sur",
+        "ESPN 4 Norte"
+      ],
+      "network": null,
+      "owners": [
+        "ESPN Inc."
+      ]
+    },
+    {
       "id": "ESPN5LatinAmerica.us",
       "name": "ESPN 5 Latin America",
       "logo": null,
       "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+      "country": "United States",
+      "countryCode": "US",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "ESPN Inc."
+      ]
+    },
+    {
+      "id": "ESPN6LatinAmerica.us",
+      "name": "ESPN 6 Latin America",
+      "logo": null,
+      "url": "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -73597,6 +73678,28 @@
       "owners": []
     },
     {
+      "id": "HGTV.de",
+      "name": "HGTV",
+      "logo": null,
+      "url": "http://46.244.99.71:8181/stream/18/index.m3u8",
+      "country": "Germany",
+      "countryCode": "DE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Estilo de Vida"
+      ],
+      "altNames": [
+        "Home & Garden TV"
+      ],
+      "network": null,
+      "owners": [
+        "Skydance Corporation"
+      ]
+    },
+    {
       "id": "HGTV.hu",
       "name": "HGTV",
       "logo": null,
@@ -73987,6 +74090,28 @@
       "altNames": [],
       "network": null,
       "owners": []
+    },
+    {
+      "id": "HirTV.hu",
+      "name": "Hir TV",
+      "logo": null,
+      "url": "https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8",
+      "country": "Hungary",
+      "countryCode": "HU",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Noticias"
+      ],
+      "altNames": [
+        "Hír TV"
+      ],
+      "network": null,
+      "owners": [
+        "Hír Televízió Zrt."
+      ]
     },
     {
       "id": "HirshabelleTV.so",
@@ -81592,6 +81717,24 @@
       ]
     },
     {
+      "id": "ITN.lk",
+      "name": "ITN",
+      "logo": null,
+      "url": "https://str001.peotv.lk/ndrm/live/itn/master.m3u8",
+      "country": "Sri Lanka",
+      "countryCode": "LK",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "ITV.ua",
       "name": "ITV",
       "logo": null,
@@ -86032,6 +86175,24 @@
       "section": "general",
       "categories": [
         "Música"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "KayiTV.tr",
+      "name": "Kayi TV",
+      "logo": null,
+      "url": "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8",
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
       ],
       "altNames": [],
       "network": null,
@@ -96941,6 +97102,26 @@
       ]
     },
     {
+      "id": "MalabarChannelLive.in",
+      "name": "Malabar Channel Live",
+      "logo": null,
+      "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8",
+      "country": "India",
+      "countryCode": "IN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [
+        "Malabar Channel"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "MalabarPlus.in",
       "name": "Malabar Plus",
       "logo": null,
@@ -103698,6 +103879,24 @@
       ]
     },
     {
+      "id": "MojTV.tr",
+      "name": "Moj TV",
+      "logo": null,
+      "url": "https://mojhls.wns.live/hls/stream.m3u8",
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "Moji.id",
       "name": "Moji",
       "logo": null,
@@ -109930,6 +110129,24 @@
       "owners": []
     },
     {
+      "id": "Nattuvartha.in",
+      "name": "Nattuvartha",
+      "logo": null,
+      "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8",
+      "country": "India",
+      "countryCode": "IN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "NaturalTV.tr",
       "name": "Natural TV",
       "logo": null,
@@ -114198,7 +114415,7 @@
         "Infantil"
       ],
       "altNames": [
-        "Nickelodeon Cl��ssico"
+        "Nickelodeon Clássico"
       ],
       "network": "Pluto TV",
       "owners": [
@@ -123150,6 +123367,24 @@
       "altNames": [
         "Panche Televisión"
       ],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "PanerexTV.pl",
+      "name": "PanerexTV",
+      "logo": null,
+      "url": "https://owncast.rudd-adhara.ts.net/hls/stream.m3u8",
+      "country": "Poland",
+      "countryCode": "PL",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
       "network": null,
       "owners": []
     },
@@ -135486,6 +135721,26 @@
       "section": "general",
       "categories": [
         "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "Primired.ar",
+      "name": "Primired",
+      "logo": null,
+      "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "peliculas",
+      "categories": [
+        "Entretenimiento",
+        "Series",
+        "Películas"
       ],
       "altNames": [],
       "network": null,
@@ -156571,6 +156826,26 @@
       "owners": []
     },
     {
+      "id": "ShowTV.tr",
+      "name": "Show TV",
+      "logo": null,
+      "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Albayrak Holding"
+      ]
+    },
+    {
       "id": "ShowtimeFamilyZone.us",
       "name": "Showtime Family Zone",
       "logo": null,
@@ -157439,6 +157714,26 @@
       "network": null,
       "owners": [
         "Grupo SIPSE"
+      ]
+    },
+    {
+      "id": "SirasaTV.lk",
+      "name": "Sirasa TV",
+      "logo": null,
+      "url": "https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8",
+      "country": "Sri Lanka",
+      "countryCode": "LK",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": "MTV Channel",
+      "owners": [
+        "Capital Maharaja"
       ]
     },
     {
@@ -178461,6 +178756,26 @@
       "owners": []
     },
     {
+      "id": "TNLTV.lk",
+      "name": "TNL TV",
+      "logo": null,
+      "url": "https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8",
+      "country": "Sri Lanka",
+      "countryCode": "LK",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Telshan Network Pvt. Ltd."
+      ]
+    },
+    {
       "id": "TNN16.th",
       "name": "TNN16",
       "logo": null,
@@ -184649,6 +184964,26 @@
       "altNames": [],
       "network": null,
       "owners": []
+    },
+    {
+      "id": "TVDerana.lk",
+      "name": "TV Derana",
+      "logo": null,
+      "url": "https://str001.peotv.lk/ndrm/live/derana/master.m3u8",
+      "country": "Sri Lanka",
+      "countryCode": "LK",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Power House Pvt Ltd"
+      ]
     },
     {
       "id": "TVDestak.br",
@@ -204665,7 +205000,7 @@
       "id": "WOXTV.us",
       "name": "WOX TV",
       "logo": null,
-      "url": "https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8",
+      "url": "https://www.woxtv.net/senal/woxtv.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -205769,6 +206104,26 @@
       ],
       "altNames": [
         "הערוץ הים תיכוני"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "YanbianCineseComprehensiveChannel.cn",
+      "name": "Yanbian Cinese Comprehensive Channel",
+      "logo": null,
+      "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
+      "country": "China",
+      "countryCode": "CN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "汉语综合频道"
       ],
       "network": null,
       "owners": []
@@ -209960,17 +210315,17 @@
     {
       "id": "deportes",
       "name": "Deportes",
-      "count": 460
+      "count": 463
     },
     {
       "id": "peliculas",
       "name": "Películas",
-      "count": 638
+      "count": 639
     },
     {
       "id": "series",
       "name": "Series",
-      "count": 335
+      "count": 334
     },
     {
       "id": "infantil",
@@ -209985,31 +210340,31 @@
     {
       "id": "general",
       "name": "General",
-      "count": 6806
+      "count": 6821
     }
   ],
   "stats": {
-    "total": 32040,
-    "withStreams": 10624,
+    "total": 32054,
+    "withStreams": 10642,
     "spanish": 2002,
     "adult": 78,
     "bySection": {
-      "peliculas": 638,
-      "general": 6806,
+      "peliculas": 639,
+      "general": 6821,
       "español": 1859,
       "infantil": 448,
-      "series": 335,
-      "deportes": 460
+      "series": 334,
+      "deportes": 463
     },
     "topCountries": [
       {
         "code": "US",
-        "count": 1665,
+        "count": 1667,
         "name": "United States"
       },
       {
         "code": "IN",
-        "count": 812,
+        "count": 814,
         "name": "India"
       },
       {
@@ -210019,7 +210374,7 @@
       },
       {
         "code": "DE",
-        "count": 376,
+        "count": 377,
         "name": "Germany"
       },
       {
@@ -210039,7 +210394,7 @@
       },
       {
         "code": "ES",
-        "count": 242,
+        "count": 241,
         "name": "Spain"
       },
       {
@@ -210054,6 +210409,6 @@
       }
     ]
   },
-  "lastUpdated": "2026-11-29T04:00:01.189Z",
+  "lastUpdated": "2026-11-30T04:33:08.138Z",
   "source": "orion-stream"
 }
