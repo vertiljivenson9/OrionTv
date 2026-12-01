@@ -255,7 +255,7 @@
         "General"
       ],
       "altNames": [
-        "1+1 Марафон"
+        "1+1 Ма��афон"
       ],
       "network": null,
       "owners": [
@@ -2627,7 +2627,7 @@
       "id": "4TVNews.in",
       "name": "4TV News",
       "logo": null,
-      "url": "https://fta.ektv.in/live/647/master.m3u8",
+      "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -4905,7 +4905,7 @@
       "id": "ABCNewsLive3.us",
       "name": "ABC News Live 3",
       "logo": null,
-      "url": "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -4925,7 +4925,7 @@
       "id": "ABCNewsLive4.us",
       "name": "ABC News Live 4",
       "logo": null,
-      "url": "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -4945,7 +4945,7 @@
       "id": "ABCNewsLive5.us",
       "name": "ABC News Live 5",
       "logo": null,
-      "url": "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -9507,6 +9507,26 @@
       "owners": []
     },
     {
+      "id": "AlbaCarolinaTV.ro",
+      "name": "Alba Carolina TV",
+      "logo": null,
+      "url": "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Carolina TV"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "AlbKanaleMusicTV.al",
       "name": "AlbKanale Music TV",
       "logo": null,
@@ -11757,24 +11777,6 @@
       "owners": []
     },
     {
-      "id": "AMNTV.in",
-      "name": "AMN TV",
-      "logo": null,
-      "url": "https://live.onecloudlive.in/amn/amntv/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "AmouYazidTV.dz",
       "name": "Amou Yazid TV",
       "logo": null,
@@ -12119,24 +12121,6 @@
       "owners": [
         "ATV Limited"
       ]
-    },
-    {
-      "id": "AnandpurLive.in",
-      "name": "Anandpur Live",
-      "logo": null,
-      "url": "https://mumt05.tangotv.in/87NeALx2ANANDPURLIVE/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Religioso"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "ANBNews.in",
@@ -12920,26 +12904,6 @@
       "altNames": [
         "Αντέννα"
       ],
-      "network": null,
-      "owners": [
-        "Antenna Group"
-      ]
-    },
-    {
-      "id": "ANT1Satellite.gr",
-      "name": "ANT1 Satellite",
-      "logo": null,
-      "url": "http://194.156.236.36/stream/13/index.m3u8",
-      "country": "Greece",
-      "countryCode": "GR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
       "network": null,
       "owners": [
         "Antenna Group"
@@ -14013,7 +13977,7 @@
       "id": "AradanaTV.in",
       "name": "Aradana TV",
       "logo": null,
-      "url": "https://mumbai-edge.smartplaytv.in/AradanaTV/index.m3u8",
+      "url": "https://yuppnimrestreammum.akamaized.net/181224/smil:aradanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -14202,6 +14166,24 @@
       "owners": [
         "Agricultural and Rural Development Bank"
       ]
+    },
+    {
+      "id": "ArdealTV.ro",
+      "name": "Ardeal TV",
+      "logo": null,
+      "url": "https://kick.n4ri.xyz/ardealtv/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
     },
     {
       "id": "AreWeThereYet.us",
@@ -14871,7 +14853,7 @@
       "id": "ART.gr",
       "name": "ART",
       "logo": null,
-      "url": "https://rumble.com/live-hls-dvr/78ixwi/playlist.m3u8",
+      "url": "https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8",
       "country": "Greece",
       "countryCode": "GR",
       "language_primary": null,
@@ -14909,26 +14891,6 @@
       ],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "ARTTV.gr",
-      "name": "ART TV",
-      "logo": null,
-      "url": "https://rtmp.win:3696/live/arttvgrlive.m3u8",
-      "country": "Greece",
-      "countryCode": "GR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "ART TV Gkaniatsas S.A."
-      ]
     },
     {
       "id": "arte.de",
@@ -15393,24 +15355,6 @@
       "section": "general",
       "categories": [
         "Religioso"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "AshwaveegaNews24x7.in",
-      "name": "Ashwaveega News 24x7",
-      "logo": null,
-      "url": "https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Noticias"
       ],
       "altNames": [],
       "network": null,
@@ -16368,24 +16312,6 @@
       "owners": [
         "Multimedia Production Company"
       ]
-    },
-    {
-      "id": "ATNSamachar.in",
-      "name": "ATN Samachar",
-      "logo": null,
-      "url": "https://newsliveindia.com:4433/atn/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Noticias"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "AtomicAcademyTV.ro",
@@ -21288,6 +21214,26 @@
       "owners": []
     },
     {
+      "id": "beINSports1.qa",
+      "name": "beIN Sports 1",
+      "logo": null,
+      "url": "http://92.118.39.47:8081/bein1fr/index.m3u8",
+      "country": "Qatar",
+      "countryCode": "QA",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "beIN Media Group"
+      ]
+    },
+    {
       "id": "beINSports1Turk.tr",
       "name": "beIN Sports 1 Turk",
       "logo": null,
@@ -22828,24 +22774,6 @@
       "owners": [
         "Kalyan Jewellers"
       ]
-    },
-    {
-      "id": "BhakthiSiri.in",
-      "name": "Bhakthi Siri",
-      "logo": null,
-      "url": "https://mumbai-edge.smartplaytv.in/Bhakthisiri/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Religioso"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "BhakthiTV.in",
@@ -26283,7 +26211,7 @@
       "id": "BRKNews.in",
       "name": "BRK News",
       "logo": null,
-      "url": "https://mumbai-edge.smartplaytv.in/BRKNEWS/index.m3u8",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -35767,24 +35695,6 @@
       ]
     },
     {
-      "id": "CCTVKunnamkulam.in",
-      "name": "CCTV Kunnamkulam",
-      "logo": null,
-      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "CCTV1.cn",
       "name": "CCTV-1",
       "logo": null,
@@ -43503,6 +43413,26 @@
       ]
     },
     {
+      "id": "CNNj.jp",
+      "name": "CNNj",
+      "logo": null,
+      "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
+      "country": "Japan",
+      "countryCode": "JP",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Noticias"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Skydance Corporation"
+      ]
+    },
+    {
       "id": "CNTMasTV.do",
       "name": "CNT Mas TV",
       "logo": null,
@@ -43729,76 +43659,10 @@
       ]
     },
     {
-      "id": "ColorsBangla.in",
-      "name": "Colors Bangla",
-      "logo": null,
-      "url": "http://103.16.24.4:8083/12.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": "Colors",
-      "owners": [
-        "JioStar India Pvt. Ltd.",
-        "Reliance Industries(RIL)",
-        "The Walt Disney Company"
-      ]
-    },
-    {
       "id": "ColorsCineplex.in",
       "name": "Colors Cineplex",
       "logo": null,
       "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Colors",
-      "owners": [
-        "JioStar India Pvt. Ltd.",
-        "Reliance Industries(RIL)",
-        "The Walt Disney Company"
-      ]
-    },
-    {
-      "id": "ColorsCineplexBollywood.in",
-      "name": "Colors Cineplex Bollywood",
-      "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Colors",
-      "owners": [
-        "JioStar India Pvt. Ltd.",
-        "Reliance Industries(RIL)",
-        "The Walt Disney Company"
-      ]
-    },
-    {
-      "id": "ColorsCineplexSuperhits.in",
-      "name": "Colors Cineplex Superhits",
-      "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -43903,27 +43767,6 @@
       "network": null,
       "owners": [
         "Viacom18"
-      ]
-    },
-    {
-      "id": "ColorsRishtey.in",
-      "name": "Colors Rishtey",
-      "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/297962113?profile=pass",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "JioStar India Pvt. Ltd.",
-        "Reliance Industries(RIL)"
       ]
     },
     {
@@ -45795,6 +45638,24 @@
       "owners": [
         "Cricket Australia (CA)"
       ]
+    },
+    {
+      "id": "CrimePlusInvestigation.ro",
+      "name": "Crime + Investigation",
+      "logo": null,
+      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Documentales"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
     },
     {
       "id": "CrimePlusInvestigation.us",
@@ -49042,7 +48903,7 @@
       "id": "DDManipur.in",
       "name": "DD Manipur",
       "logo": null,
-      "url": "https://fta.ektv.in/live/671/master.m3u8",
+      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -49103,7 +48964,7 @@
       "id": "DDNagaland.in",
       "name": "DD Nagaland",
       "logo": null,
-      "url": "https://fta.ektv.in/live/670/master.m3u8",
+      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -49183,7 +49044,7 @@
       "id": "DDPunjabi.in",
       "name": "DD Punjabi",
       "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass",
+      "url": "https://fta.ektv.in/live/177/master.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -49305,7 +49166,7 @@
       "id": "DDTripura.in",
       "name": "DD Tripura",
       "logo": null,
-      "url": "https://fta.ektv.in/live/661/master.m3u8",
+      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -50786,26 +50647,6 @@
       "owners": []
     },
     {
-      "id": "DHE.us",
-      "name": "DHE",
-      "logo": null,
-      "url": "http://15.204.246.24:8080/DHEHD/index.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "DHE Group"
-      ]
-    },
-    {
       "id": "DheeranTV.in",
       "name": "Dheeran TV",
       "logo": null,
@@ -51048,6 +50889,26 @@
       "section": "general",
       "categories": [
         "Familia"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "United Group"
+      ]
+    },
+    {
+      "id": "DiemaSport.bg",
+      "name": "Diema Sport",
+      "logo": null,
+      "url": "https://cdn.bulgariatv.workers.dev/diemasport.m3u8",
+      "country": "Bulgaria",
+      "countryCode": "BG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
       ],
       "altNames": [],
       "network": null,
@@ -51433,29 +51294,6 @@
       "network": null,
       "owners": [
         "MPIU"
-      ]
-    },
-    {
-      "id": "DionTV.gr",
-      "name": "Dion TV",
-      "logo": null,
-      "url": "https://rtmp.win:3650/live/diontvlive.m3u8",
-      "country": "Greece",
-      "countryCode": "GR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Pontos TV",
-        "Δίον Τηλεόραση"
-      ],
-      "network": null,
-      "owners": [
-        "Dion TV S.A."
       ]
     },
     {
@@ -53106,7 +52944,7 @@
         "Educación"
       ],
       "altNames": [
-        "สถานีวิทยุโทรทัศน์การศึกษาทางไกลผ่านดาวเทียม"
+        "สถา���ีวิทยุโทรทัศน์การศึกษาทางไกลผ่านดาวเทียม"
       ],
       "network": null,
       "owners": [
@@ -58770,6 +58608,28 @@
       "owners": []
     },
     {
+      "id": "EpsilonTV.gr",
+      "name": "Epsilon TV",
+      "logo": null,
+      "url": "https://neon.streams.gr:8081/epsilontv/index.m3u8",
+      "country": "Greece",
+      "countryCode": "GR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Έψιλον Τηλεόραση"
+      ],
+      "network": null,
+      "owners": [
+        "Star Hellenic Radio Television"
+      ]
+    },
+    {
       "id": "eQtv.ua",
       "name": "eQtv",
       "logo": null,
@@ -58889,7 +58749,7 @@
       "id": "ERTCosmosCyprus.cy",
       "name": "ERT Cosmos Cyprus",
       "logo": null,
-      "url": "https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8",
+      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd",
       "country": "Cyprus",
       "countryCode": "CY",
       "language_primary": null,
@@ -58901,6 +58761,30 @@
       ],
       "altNames": [],
       "network": "ERT",
+      "owners": [
+        "Hellenic Broadcasting Corporation"
+      ]
+    },
+    {
+      "id": "ERTKids.gr",
+      "name": "ERT Kids",
+      "logo": null,
+      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd",
+      "country": "Greece",
+      "countryCode": "GR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "infantil",
+      "categories": [
+        "Animación",
+        "Infantil"
+      ],
+      "altNames": [
+        "ΕΡΤ Kids",
+        "ERTflix Kids TV"
+      ],
+      "network": "ERTflix",
       "owners": [
         "Hellenic Broadcasting Corporation"
       ]
@@ -58921,29 +58805,6 @@
       ],
       "altNames": [
         "ΕΡΤ News"
-      ],
-      "network": null,
-      "owners": [
-        "Hellenic Broadcasting Corporation"
-      ]
-    },
-    {
-      "id": "ERT3.gr",
-      "name": "ERT3",
-      "logo": null,
-      "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8",
-      "country": "Greece",
-      "countryCode": "GR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [
-        "ΕΡΤ3",
-        "ET3"
       ],
       "network": null,
       "owners": [
@@ -60741,7 +60602,7 @@
       "id": "EuroTV.gr",
       "name": "Euro TV",
       "logo": null,
-      "url": "https://lbgo.bozztv.com/ssh101/ssh101/eurotvlive/playlist.m3u8",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8",
       "country": "Greece",
       "countryCode": "GR",
       "language_primary": null,
@@ -62716,7 +62577,7 @@
       "id": "FashionTV.in",
       "name": "FashionTV",
       "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass",
+      "url": "http://163.61.226.31:9981/stream/channelid/943090988?profile=pass",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -64887,6 +64748,26 @@
       "network": "Food Network",
       "owners": [
         "Skydance Corporation"
+      ]
+    },
+    {
+      "id": "FoodNetwork.ro",
+      "name": "Food Network",
+      "logo": null,
+      "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Cocina"
+      ],
+      "altNames": [],
+      "network": "Food Network",
+      "owners": [
+        "Skydance EMEA"
       ]
     },
     {
@@ -67330,7 +67211,7 @@
       "id": "GarshomTV.uk",
       "name": "Garshom TV",
       "logo": null,
-      "url": "https://og2qd3aal7an-hls-live.5centscdn.com/garshomtv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+      "url": "https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8",
       "country": "United Kingdom",
       "countryCode": "UK",
       "language_primary": null,
@@ -69753,7 +69634,7 @@
       "id": "Goldmines.in",
       "name": "Goldmines",
       "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/863672695?profile=pass",
+      "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -69815,7 +69696,7 @@
       "id": "GoldminesBollywood.in",
       "name": "Goldmines Bollywood",
       "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -69835,7 +69716,7 @@
       "id": "GoldminesMovies.in",
       "name": "Goldmines Movies",
       "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass",
+      "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -70195,6 +70076,24 @@
       ],
       "altNames": [],
       "network": "Pluto TV",
+      "owners": []
+    },
+    {
+      "id": "GorjTV.ro",
+      "name": "Gorj TV",
+      "logo": null,
+      "url": "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
       "owners": []
     },
     {
@@ -72506,7 +72405,7 @@
       "id": "HarvestTV.in",
       "name": "Harvest TV",
       "logo": null,
-      "url": "https://mumbai-edge.smartplaytv.in/HarvestTV/index.m3u8",
+      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -74077,7 +73976,7 @@
       "id": "HinduDharmam.in",
       "name": "Hindu Dharmam",
       "logo": null,
-      "url": "https://mumbai-edge.smartplaytv.in/Hindudharmam/index.m3u8",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -75172,6 +75071,26 @@
       "owners": [
         "Cheongju Broadcasting Corporation"
       ]
+    },
+    {
+      "id": "HlektraTV.gr",
+      "name": "Hlektra TV",
+      "logo": null,
+      "url": "https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8",
+      "country": "Greece",
+      "countryCode": "GR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Ηλέκτρα TV"
+      ],
+      "network": null,
+      "owners": []
     },
     {
       "id": "HLKJDTV.kr",
@@ -81272,7 +81191,7 @@
       "id": "IshwarBhaktiTV.in",
       "name": "Ishwar Bhakti TV",
       "logo": null,
-      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8",
+      "url": "https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -82336,7 +82255,7 @@
       "id": "JantaTV.in",
       "name": "Janta TV",
       "logo": null,
-      "url": "https://live.jswk.online/IK_RTPM/live/index.m3u8",
+      "url": "https://fta.ektv.in/live/106/106_0.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -84646,6 +84565,24 @@
       "owners": []
     },
     {
+      "id": "KabackTV.gn",
+      "name": "Kaback TV",
+      "logo": null,
+      "url": "https://broadlio.com/hls/tv/kaback-tv.m3u8",
+      "country": "Guinea",
+      "countryCode": "GN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "Kabaddi24x7.in",
       "name": "Kabaddi 24x7",
       "logo": null,
@@ -85136,6 +85073,26 @@
       "owners": [
         "Tanaya Patnaik"
       ]
+    },
+    {
+      "id": "Kanal0.bg",
+      "name": "Kanal 0",
+      "logo": null,
+      "url": "https://old.rn-tv.com/k0/stream.m3u8",
+      "country": "Bulgaria",
+      "countryCode": "BG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Канал 0"
+      ],
+      "network": null,
+      "owners": []
     },
     {
       "id": "Kanal10Asia.se",
@@ -85977,30 +85934,10 @@
       "owners": []
     },
     {
-      "id": "KasargodVision.in",
-      "name": "Kasargod Vision",
-      "logo": null,
-      "url": "https://live.skystream.in/live/kasaragodvsn/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [
-        "Kasaragod Vision"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "KashishNews.in",
       "name": "Kashish News",
       "logo": null,
-      "url": "https://cdn.pishow.tv/ott/live/1471/master.m3u8",
+      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -86271,6 +86208,24 @@
       "owners": []
     },
     {
+      "id": "KBSTV.ug",
+      "name": "KBS TV",
+      "logo": null,
+      "url": "https://kbstv.co.ug/live/abr/master.m3u8",
+      "country": "Uganda",
+      "countryCode": "UG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "KBSWorld.kr",
       "name": "KBS World",
       "logo": null,
@@ -86373,26 +86328,6 @@
       "altNames": [],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "KCLTV.in",
-      "name": "KCL TV",
-      "logo": null,
-      "url": "https://kcltv.livebox.co.in/kclhls/live.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Kozhikode Cable Communicatiors Ltd"
-      ]
     },
     {
       "id": "KCM.sg",
@@ -93754,6 +93689,24 @@
       ]
     },
     {
+      "id": "Live7TV.bg",
+      "name": "Live 7 TV",
+      "logo": null,
+      "url": "https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8",
+      "country": "Bulgaria",
+      "countryCode": "BG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Cultura"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "LiveMusic.us",
       "name": "Live Music",
       "logo": null,
@@ -94635,6 +94588,24 @@
       "section": "español",
       "categories": [
         "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "LostCartoonTreasures.us",
+      "name": "Lost Cartoon Treasures",
+      "logo": null,
+      "url": "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8",
+      "country": "United States",
+      "countryCode": "US",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "infantil",
+      "categories": [
+        "Animación"
       ],
       "altNames": [],
       "network": null,
@@ -97682,7 +97653,7 @@
       "id": "ManoranjanMovies.in",
       "name": "Manoranjan Movies",
       "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/509213855?profile=pass",
+      "url": "https://fta.ektv.in/live/47/47_0.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -100857,6 +100828,26 @@
       "network": null,
       "owners": [
         "Mega Media"
+      ]
+    },
+    {
+      "id": "MegaNews.gr",
+      "name": "Mega News",
+      "logo": null,
+      "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
+      "country": "Greece",
+      "countryCode": "GR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Noticias"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Alter Ego Mass Media Co. S.A."
       ]
     },
     {
@@ -105994,7 +105985,7 @@
       "id": "MTV.in",
       "name": "MTV",
       "logo": null,
-      "url": "https://maamusic.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
+      "url": "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -108898,7 +108889,7 @@
       "id": "NanaksarLive.in",
       "name": "Nanaksar Live",
       "logo": null,
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3NANAKSARLIVE/index.m3u8",
+      "url": "https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -111413,24 +111404,6 @@
       ]
     },
     {
-      "id": "NetmaxTV.gr",
-      "name": "Netmax TV",
-      "logo": null,
-      "url": "https://es1.crystalweb.net:1936/netmaxtv/netmaxtv/playlist.m3u8",
-      "country": "Greece",
-      "countryCode": "GR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "Network10.in",
       "name": "Network 10",
       "logo": null,
@@ -111777,24 +111750,6 @@
       "name": "News 7 Tamil",
       "logo": null,
       "url": "https://cdn.pishow.tv/ott/live/1498/master.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Noticias"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "NewsAdda.in",
-      "name": "News Adda",
-      "logo": null,
-      "url": "https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -115359,7 +115314,7 @@
       "id": "NKTVBangla.in",
       "name": "NK TV Bangla",
       "logo": null,
-      "url": "https://nktv.smartstream.video/smartstream-us/nkbangla/nkbangla/playlist.m3u8",
+      "url": "https://mumt05.tangotv.in/87NeALx2NKTVPLUSBANGLA/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -115390,26 +115345,6 @@
         "General"
       ],
       "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "NMMediaChannelHD.in",
-      "name": "NM Media Channel HD",
-      "logo": null,
-      "url": "https://live.skystream.in/live/newmedia2924/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [
-        "New Media"
-      ],
       "network": null,
       "owners": []
     },
@@ -121632,6 +121567,30 @@
       "altNames": [],
       "network": null,
       "owners": []
+    },
+    {
+      "id": "OpenTV.gr",
+      "name": "Open TV",
+      "logo": null,
+      "url": "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8",
+      "country": "Greece",
+      "countryCode": "GR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Epsilon TV",
+        "epsilontv",
+        "Open Beyond"
+      ],
+      "network": null,
+      "owners": [
+        "Radiotelevision S.A."
+      ]
     },
     {
       "id": "Opinionsur.cl",
@@ -137005,24 +136964,6 @@
       "owners": []
     },
     {
-      "id": "PunjabiBeatsHD.in",
-      "name": "Punjabi Beats HD",
-      "logo": null,
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Música"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "PunjabiHits.in",
       "name": "Punjabi Hits",
       "logo": null,
@@ -137435,7 +137376,7 @@
       "id": "QTV.in",
       "name": "Q TV",
       "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/359164420?profile=pass",
+      "url": "https://fta.ektv.in/live/25/master.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -145203,7 +145144,7 @@
       "id": "RepublicBharat.in",
       "name": "Republic Bharat",
       "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/1090287783?profile=pass",
+      "url": "https://cdn.pishow.tv/ott/live/1053/master.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -151687,7 +151628,7 @@
       "id": "SadhnaPlusNews.in",
       "name": "Sadhna Plus News",
       "logo": null,
-      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -151935,6 +151876,26 @@
         "Zee Media Corporation Limited (ZMCL)",
         "The Essel Group"
       ]
+    },
+    {
+      "id": "SalajeanulINFO.ro",
+      "name": "Salajeanul INFO",
+      "logo": null,
+      "url": "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Sălăjeanul INFO"
+      ],
+      "network": null,
+      "owners": []
     },
     {
       "id": "SalamTV.id",
@@ -153001,26 +152962,6 @@
       "owners": []
     },
     {
-      "id": "SanskarWebTV.in",
-      "name": "Sanskar Web TV",
-      "logo": null,
-      "url": "https://deatfcv3xdvi3.cloudfront.net/out/v1/7a43dd2f64e34ec28da1b4bd6923251a/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Religioso"
-      ],
-      "altNames": [
-        "संस्कार Digital"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "SantaCeciliaTV.br",
       "name": "Santa Cecilia TV",
       "logo": null,
@@ -153440,24 +153381,6 @@
       "name": "Satsang TV",
       "logo": null,
       "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/e903e03c2b414ee0b74db68d7779ccad/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Religioso"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SatsangWebTV.in",
-      "name": "Satsang Web TV",
-      "logo": null,
-      "url": "https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -155749,42 +155672,6 @@
       "owners": []
     },
     {
-      "id": "ShaheedanLive.in",
-      "name": "Shaheedan Live",
-      "logo": null,
-      "url": "https://mumt06.tangotv.in/qYyB8fXVSHAHEEDDANLIVE/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Religioso"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "ShaheedanShahib.in",
-      "name": "Shaheedan Shahib",
-      "logo": null,
-      "url": "https://mumt03.tangotv.in/Dsly5z3HSHAHEEDBABADEEPSINGH/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Religioso"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "ShakthiTV.lk",
       "name": "Shakthi TV",
       "logo": null,
@@ -156339,7 +156226,7 @@
       "id": "ShekinahTV.in",
       "name": "Shekinah TV",
       "logo": null,
-      "url": "https://livetv.timeiptv.in/ShekinahNewsIndia/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8",
+      "url": "https://cdn.pishow.tv/ott/live/447/master.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -156533,27 +156420,6 @@
       "altNames": [],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "ShikshaTV.in",
-      "name": "Shiksha TV",
-      "logo": null,
-      "url": "http://103.89.46.106:8080/hls/shikshatvhd/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Cultura",
-        "Educación"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Webel Mediatronics Ltd"
-      ]
     },
     {
       "id": "Shinchan.us",
@@ -156811,7 +156677,7 @@
       "id": "ShowTurk.tr",
       "name": "Show Turk",
       "logo": null,
-      "url": "https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8",
+      "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
       "country": "Turkiye",
       "countryCode": "TR",
       "language_primary": null,
@@ -157349,24 +157215,6 @@
       ]
     },
     {
-      "id": "SikhRatnavali.in",
-      "name": "Sikh Ratnavali",
-      "logo": null,
-      "url": "https://livetv.kableone.com/hls/live/2111218/SikhRatnavali/master.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Religioso"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "SikhSpiritualCentreRexdale.ca",
       "name": "Sikh Spiritual Centre Rexdale",
       "logo": null,
@@ -157888,24 +157736,6 @@
       "altNames": [
         "Сител"
       ],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SITI24x7.in",
-      "name": "SITI 24x7",
-      "logo": null,
-      "url": "https://www.schannels.in/SITI24X7_1/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Noticias"
-      ],
-      "altNames": [],
       "network": null,
       "owners": []
     },
@@ -158903,6 +158733,24 @@
       "owners": [
         "Sky Group"
       ]
+    },
+    {
+      "id": "SkySportsNews.ie",
+      "name": "Sky Sports News",
+      "logo": null,
+      "url": "http://92.118.39.47:8081/skyarena/index.m3u8",
+      "country": "Ireland",
+      "countryCode": "IE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
     },
     {
       "id": "SkySportsNews.uk",
@@ -160644,53 +160492,6 @@
       ]
     },
     {
-      "id": "SonyPal.in",
-      "name": "Sony Pal",
-      "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": "Sony Pictures Networks",
-      "owners": [
-        "Sony Pictures Networks India (SPNI)",
-        "Culver Max Entertainment Private Limited"
-      ]
-    },
-    {
-      "id": "SonySportsTen2.in",
-      "name": "Sony Sports Ten 2",
-      "logo": null,
-      "url": "http://103.16.24.4:8083/6.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [
-        "Sony Ten 2",
-        "Ten 2",
-        "Ten Action",
-        "Ten Action+"
-      ],
-      "network": "Sony Sports Network",
-      "owners": [
-        "Sony Pictures Networks India (SPNI)",
-        "Culver Max Entertainment Private Limited"
-      ]
-    },
-    {
       "id": "SonySportsTen3Hindi.in",
       "name": "Sony Sports Ten 3 Hindi",
       "logo": null,
@@ -160711,49 +160512,6 @@
         "Ten Cricket"
       ],
       "network": "Sony Sports Network",
-      "owners": [
-        "Sony Pictures Networks India (SPNI)",
-        "Culver Max Entertainment Private Limited"
-      ]
-    },
-    {
-      "id": "SonyWah.in",
-      "name": "Sony Wah",
-      "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Sony Pictures Networks",
-      "owners": [
-        "Sony Pictures Networks India (SPNI)",
-        "Culver Max Entertainment Private Limited"
-      ]
-    },
-    {
-      "id": "SonyYay.in",
-      "name": "Sony Yay!",
-      "logo": null,
-      "url": "https://r2.amml.in/sony-yay/live.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Animación",
-        "Infantil"
-      ],
-      "altNames": [],
-      "network": "Sony Pictures Networks",
       "owners": [
         "Sony Pictures Networks India (SPNI)",
         "Culver Max Entertainment Private Limited"
@@ -164187,50 +163945,6 @@
       "owners": []
     },
     {
-      "id": "StarUtsav.in",
-      "name": "Star Utsav",
-      "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/894286890?profile=pass",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": "JioStar",
-      "owners": [
-        "JioStar India Pvt. Ltd.",
-        "Reliance Industries(RIL)",
-        "The Walt Disney Company"
-      ]
-    },
-    {
-      "id": "StarUtsavMovies.in",
-      "name": "Star Utsav Movies",
-      "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "JioStar",
-      "owners": [
-        "JioStar India Pvt. Ltd.",
-        "Reliance Industries(RIL)",
-        "The Walt Disney Company"
-      ]
-    },
-    {
       "id": "StarVijay.in",
       "name": "Star Vijay",
       "logo": null,
@@ -164289,24 +164003,6 @@
       ],
       "altNames": [],
       "network": "Stara TV",
-      "owners": []
-    },
-    {
-      "id": "Starnet.in",
-      "name": "Starnet",
-      "logo": null,
-      "url": "https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
       "owners": []
     },
     {
@@ -164387,26 +164083,6 @@
       "network": null,
       "owners": [
         "Start"
-      ]
-    },
-    {
-      "id": "StartTV.gr",
-      "name": "Start TV",
-      "logo": null,
-      "url": "https://live.cast-control.eu/StartMedia/StartMedia/playlist.m3u8",
-      "country": "Greece",
-      "countryCode": "GR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Noticias"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Start Media"
       ]
     },
     {
@@ -167864,42 +167540,6 @@
       "section": "general",
       "categories": [
         "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SwastikTV.in",
-      "name": "Swastik TV",
-      "logo": null,
-      "url": "https://server.playontv.in/swastiktv/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Religioso"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SwatantraTV.in",
-      "name": "Swatantra TV",
-      "logo": null,
-      "url": "https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Noticias"
       ],
       "altNames": [],
       "network": null,
@@ -178211,6 +177851,28 @@
       "owners": []
     },
     {
+      "id": "TLPlus.sv",
+      "name": "TL+",
+      "logo": null,
+      "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8",
+      "country": "El Salvador",
+      "countryCode": "SV",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "series",
+      "categories": [
+        "Animación",
+        "Series",
+        "Entretenimiento"
+      ],
+      "altNames": [],
+      "network": "Grupo TL+",
+      "owners": [
+        "Jacqueline"
+      ]
+    },
+    {
       "id": "TlaxcalaTV.mx",
       "name": "Tlaxcala TV",
       "logo": null,
@@ -179621,6 +179283,24 @@
       "altNames": [
         "Тооку"
       ],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "ToonTime.us",
+      "name": "Toon Time",
+      "logo": null,
+      "url": "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8",
+      "country": "United States",
+      "countryCode": "US",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "infantil",
+      "categories": [
+        "Animación"
+      ],
+      "altNames": [],
       "network": null,
       "owners": []
     },
@@ -182941,6 +182621,26 @@
       ],
       "altNames": [
         "Temple University TV"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "TV1.bg",
+      "name": "TV 1",
+      "logo": null,
+      "url": "https://tv1.cloudcdn.bg/temp/livestream.m3u8",
+      "country": "Bulgaria",
+      "countryCode": "BG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "ТВ1"
       ],
       "network": null,
       "owners": []
@@ -188320,6 +188020,28 @@
       "owners": []
     },
     {
+      "id": "TVShumen.bg",
+      "name": "TV Shumen",
+      "logo": null,
+      "url": "http://109.104.223.124/hls/stream1.m3u8",
+      "country": "Bulgaria",
+      "countryCode": "BG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Телевизия Шумен"
+      ],
+      "network": null,
+      "owners": [
+        "Obshtinski Medien Tsentŭr"
+      ]
+    },
+    {
       "id": "TVSimCachoeiro.br",
       "name": "TV Sim Cachoeiro",
       "logo": null,
@@ -190618,6 +190340,27 @@
         "General"
       ],
       "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "TV7Kharkiv.ua",
+      "name": "TV7 Kharkiv",
+      "logo": null,
+      "url": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8",
+      "country": "Ukraine",
+      "countryCode": "UA",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [
+        "Седьмой канал Харьков",
+        "Tonis-Center"
+      ],
       "network": null,
       "owners": []
     },
@@ -196127,7 +195870,7 @@
       "id": "UniqueTV.in",
       "name": "Unique TV",
       "logo": null,
-      "url": "http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass",
+      "url": "https://fta.ektv.in/live/688/master.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -197652,6 +197395,26 @@
       "altNames": [],
       "network": null,
       "owners": []
+    },
+    {
+      "id": "VantageBase.ee",
+      "name": "Vantage Base",
+      "logo": null,
+      "url": "https://hls.lulzy.eu/vbase_1080/index.m3u8",
+      "country": "Estonia",
+      "countryCode": "EE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Música"
+      ],
+      "altNames": [],
+      "network": "Vantage Television",
+      "owners": [
+        "Lulzy Broadcasting OÜ"
+      ]
     },
     {
       "id": "VantageClassic.ee",
@@ -202111,24 +201874,6 @@
       "owners": []
     },
     {
-      "id": "VTU.in",
-      "name": "VTU",
-      "logo": null,
-      "url": "https://lbgo.bozztv.com/ssh101/ssh101/afghantheatretv/playlist.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "VTV.ar",
       "name": "VTV",
       "logo": null,
@@ -203718,26 +203463,8 @@
       "owners": []
     },
     {
-      "id": "WedoBigStories.ch",
-      "name": "Wedo Big Stories",
-      "logo": null,
-      "url": "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8",
-      "country": "Switzerland",
-      "countryCode": "CH",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "WedoTVAmor.ch",
-      "name": "Wedo TV Amor",
+      "id": "wedotvAmor.ch",
+      "name": "wedotv Amor",
       "logo": null,
       "url": "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8",
       "country": "Switzerland",
@@ -203750,16 +203477,38 @@
         "General"
       ],
       "altNames": [],
-      "network": null,
-      "owners": []
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ]
     },
     {
-      "id": "wedotvAuta.pl",
-      "name": "wedotv Auta",
+      "id": "wedotvBigStories.ch",
+      "name": "wedotv Big Stories",
       "logo": null,
-      "url": "https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8",
-      "country": "Poland",
-      "countryCode": "PL",
+      "url": "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Documentales"
+      ],
+      "altNames": [],
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ]
+    },
+    {
+      "id": "wedotvCars.ch",
+      "name": "wedotv Cars",
+      "logo": null,
+      "url": "https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8",
+      "country": "Switzerland",
+      "countryCode": "CH",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -203768,8 +203517,30 @@
         "Automovilismo"
       ],
       "altNames": [],
-      "network": null,
-      "owners": []
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ]
+    },
+    {
+      "id": "wedotvMovies.ch",
+      "name": "wedotv Movies",
+      "logo": null,
+      "url": "https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "peliculas",
+      "categories": [
+        "Películas"
+      ],
+      "altNames": [],
+      "network": "wedotv",
+      "owners": [
+        "Video Solutions AG"
+      ]
     },
     {
       "id": "WeedsNurseJackie.us",
@@ -204455,7 +204226,7 @@
       "id": "WinTV.in",
       "name": "Win TV",
       "logo": null,
-      "url": "https://mumbai-edge.smartplaytv.in/WINTV/index.m3u8",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -207931,30 +207702,10 @@
       ]
     },
     {
-      "id": "ZeeTamil.in",
-      "name": "Zee Tamil",
-      "logo": null,
-      "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8",
-      "country": "India",
-      "countryCode": "IN",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": "Z",
-      "owners": [
-        "Zee Entertainment Enterprises Limited"
-      ]
-    },
-    {
       "id": "ZeeTelugu.in",
       "name": "Zee Telugu",
       "logo": null,
-      "url": "https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8",
+      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8",
       "country": "India",
       "countryCode": "IN",
       "language_primary": null,
@@ -210315,22 +210066,22 @@
     {
       "id": "deportes",
       "name": "Deportes",
-      "count": 463
+      "count": 465
     },
     {
       "id": "peliculas",
       "name": "Películas",
-      "count": 639
+      "count": 635
     },
     {
       "id": "series",
       "name": "Series",
-      "count": 334
+      "count": 335
     },
     {
       "id": "infantil",
       "name": "Infantil",
-      "count": 448
+      "count": 450
     },
     {
       "id": "español",
@@ -210340,31 +210091,31 @@
     {
       "id": "general",
       "name": "General",
-      "count": 6821
+      "count": 6807
     }
   ],
   "stats": {
-    "total": 32054,
-    "withStreams": 10642,
-    "spanish": 2002,
+    "total": 32061,
+    "withStreams": 10629,
+    "spanish": 2003,
     "adult": 78,
     "bySection": {
-      "peliculas": 639,
-      "general": 6821,
+      "peliculas": 635,
+      "general": 6807,
       "español": 1859,
-      "infantil": 448,
-      "series": 334,
-      "deportes": 463
+      "infantil": 450,
+      "series": 335,
+      "deportes": 465
     },
     "topCountries": [
       {
         "code": "US",
-        "count": 1667,
+        "count": 1668,
         "name": "United States"
       },
       {
         "code": "IN",
-        "count": 814,
+        "count": 781,
         "name": "India"
       },
       {
@@ -210398,17 +210149,17 @@
         "name": "Spain"
       },
       {
+        "code": "RO",
+        "count": 216,
+        "name": "Romania"
+      },
+      {
         "code": "UK",
         "count": 215,
         "name": "United Kingdom"
-      },
-      {
-        "code": "RO",
-        "count": 210,
-        "name": "Romania"
       }
     ]
   },
-  "lastUpdated": "2026-11-30T04:33:08.138Z",
+  "lastUpdated": "2026-12-01T12:23:39.885Z",
   "source": "orion-stream"
 }
