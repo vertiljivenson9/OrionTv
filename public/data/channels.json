@@ -255,7 +255,7 @@
         "General"
       ],
       "altNames": [
-        "1+1 Ма��афон"
+        "1+1 Марафон"
       ],
       "network": null,
       "owners": [
@@ -3004,26 +3004,6 @@
       "owners": []
     },
     {
-      "id": "5USA.uk",
-      "name": "5USA",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10115/playlist.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Paramount Global"
-      ]
-    },
-    {
       "id": "6sotok.ua",
       "name": "6 sotok",
       "logo": null,
@@ -5623,7 +5603,7 @@
       "id": "Acasa.ro",
       "name": "Acasa",
       "logo": null,
-      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0",
+      "url": "http://91.235.165.117:8002/play/a024/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -5647,7 +5627,7 @@
       "id": "AcasaGold.ro",
       "name": "Acasa Gold",
       "logo": null,
-      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0",
+      "url": "http://91.235.165.117:8002/play/a026/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -6919,7 +6899,7 @@
       "id": "AfricanewsEnglish.fr",
       "name": "Africanews English",
       "logo": null,
-      "url": "https://c3c275b999764df8a2dd55ffe2996818.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6576/bitok/eyJzdGlkIjoiOTU0NDAyODQtOTU0My00Yzc2LThmZjQtNDRhY2YwYmQxYTYwIiwibWt0IjoicGwiLCJjaCI6NjYwNiwicHRmIjo1fQ==/26036/africanews-en.m3u8",
+      "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8",
       "country": "France",
       "countryCode": "FR",
       "language_primary": null,
@@ -7646,26 +7626,6 @@
       "network": null,
       "owners": [
         "Al Murad Group"
-      ]
-    },
-    {
-      "id": "AjwaTV.id",
-      "name": "Ajwa TV",
-      "logo": null,
-      "url": "http://ikitv.sqn.at:8000/play/a00j/index.m3u8",
-      "country": "Indonesia",
-      "countryCode": "ID",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Surya Citra Media"
       ]
     },
     {
@@ -11148,7 +11108,7 @@
       "id": "AMCenEspanol.us",
       "name": "AMC en Espanol",
       "logo": null,
-      "url": "https://amc-amcespanol-1-us.lg.wurl.tv/playlist.m3u8",
+      "url": "https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -12503,26 +12463,6 @@
       "url": "http://stream.mcquack.net/114/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": "Skydance EMEA",
-      "owners": [
-        "Skydance Corporation"
-      ]
-    },
-    {
-      "id": "AnimalPlanet.uk",
-      "name": "Animal Planet",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/10/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -14622,28 +14562,6 @@
       "owners": []
     },
     {
-      "id": "Arktika24.ru",
-      "name": "Arktika 24",
-      "logo": null,
-      "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Арктика 24"
-      ],
-      "network": "ВГТРК",
-      "owners": [
-        "ВГТРК"
-      ]
-    },
-    {
       "id": "ArlaadiTV.so",
       "name": "Arlaadi TV",
       "logo": null,
@@ -16521,7 +16439,7 @@
       "id": "ATV.pe",
       "name": "ATV",
       "logo": null,
-      "url": "https://d19e55ehz2il4i.cloudfront.net/ts:abr.m3u8",
+      "url": "http://190.93.224.42/ATV/index.m3u8",
       "country": "Peru",
       "countryCode": "PE",
       "language_primary": "Español",
@@ -16841,24 +16759,6 @@
       "section": "español",
       "categories": [
         "Música"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "AugeTV.br",
-      "name": "Auge TV",
-      "logo": null,
-      "url": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/canalaugetv/canalaugetv/playlist.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
       ],
       "altNames": [],
       "network": null,
@@ -17686,28 +17586,6 @@
         "AXN Brazil"
       ],
       "network": null,
-      "owners": [
-        "Sony Pictures Television"
-      ]
-    },
-    {
-      "id": "AXN.es",
-      "name": "AXN",
-      "logo": null,
-      "url": "http://90.170.214.40:9700/stream/avatel/axn/master.m3u8",
-      "country": "Spain",
-      "countryCode": "ES",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [
-        "AXN España"
-      ],
-      "network": "Sony Networks",
       "owners": [
         "Sony Pictures Television"
       ]
@@ -18664,7 +18542,7 @@
       "id": "BabyFirst.us",
       "name": "BabyFirst",
       "logo": null,
-      "url": "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8",
+      "url": "http://168.196.127.137:6001/play/a06j/index.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -19695,26 +19573,6 @@
       "owners": []
     },
     {
-      "id": "Bashkortostan24.ru",
-      "name": "Bashkortostan 24",
-      "logo": null,
-      "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Башкортостан 24"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "BatamTV.id",
       "name": "Batam TV",
       "logo": null,
@@ -19890,7 +19748,7 @@
       "id": "Baywatch.us",
       "name": "Baywatch",
       "logo": null,
-      "url": "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8",
+      "url": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -20082,24 +19940,6 @@
       "owners": []
     },
     {
-      "id": "BBCKids.us",
-      "name": "BBC Kids",
-      "logo": null,
-      "url": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Infantil"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": []
-    },
-    {
       "id": "BBCNews.uk",
       "name": "BBC News",
       "logo": null,
@@ -20140,26 +19980,6 @@
       ],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "BBCNL.nl",
-      "name": "BBC NL",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10021/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "BBC Studios"
-      ]
     },
     {
       "id": "BBCOne.uk",
@@ -21677,24 +21497,6 @@
       "owners": [
         "Historical Cities Foundation"
       ]
-    },
-    {
-      "id": "BemMelhor.br",
-      "name": "Bem Melhor",
-      "logo": null,
-      "url": "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/bemmelhor/bemmelhor/playlist.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "BendicionChannel.co",
@@ -24059,7 +23861,7 @@
       "id": "BloombergHT.tr",
       "name": "Bloomberg HT",
       "logo": null,
-      "url": "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8",
+      "url": "http://193.123.61.120:3000/kanal/bloomberght",
       "country": "Turkiye",
       "countryCode": "TR",
       "language_primary": null,
@@ -24294,7 +24096,7 @@
       "id": "BNChannel.id",
       "name": "BN Channel",
       "logo": null,
-      "url": "http://ikitv.sqn.at:8000/play/a01l/index.m3u8",
+      "url": "https://flv.intechmedia.net/live/ch112.m3u8",
       "country": "Indonesia",
       "countryCode": "ID",
       "language_primary": null,
@@ -24606,7 +24408,7 @@
       "id": "Boing.es",
       "name": "Boing",
       "logo": null,
-      "url": "http://90.170.214.40:9700/stream/avatel/boing/master.m3u8",
+      "url": "http://digisat.ddns.net:4022/udp/239.0.5.177:8208",
       "country": "Spain",
       "countryCode": "ES",
       "language_primary": "Español",
@@ -24830,6 +24632,24 @@
         "VIMN Nordic AB",
         "Paramount Skydance Corporation"
       ]
+    },
+    {
+      "id": "BoliviaPuntoTV.bo",
+      "name": "Bolivia Punto TV",
+      "logo": null,
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
+      "country": "Bolivia",
+      "countryCode": "BO",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
     },
     {
       "id": "BoliviaTV.bo",
@@ -25764,28 +25584,6 @@
       ],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "Breinholts.se",
-      "name": "Breinholts",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-660d6c0094db140008fe2f74.m3u8",
-      "country": "Sweden",
-      "countryCode": "SE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Viaplay Group AB (publ)",
-        "VIMN Nordic AB",
-        "Paramount Skydance Corporation"
-      ]
     },
     {
       "id": "BrevardGovernmentAccessTV.us",
@@ -27009,26 +26807,6 @@
       ]
     },
     {
-      "id": "BugTV.by",
-      "name": "Bug-TV",
-      "logo": null,
-      "url": "http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8",
-      "country": "Belarus",
-      "countryCode": "BY",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Буг-ТВ"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "BuinSomosTodos.cl",
       "name": "Buin Somos Todos",
       "logo": null,
@@ -27577,27 +27355,6 @@
       "network": null,
       "owners": [
         "Melbourne Community Television Consortium"
-      ]
-    },
-    {
-      "id": "C9N.py",
-      "name": "C9N",
-      "logo": null,
-      "url": "https://d2b5h5wyivfnfl.cloudfront.net/live/48f53430-9014-4459-a048-6169dac14140/ts:abr.m3u8",
-      "country": "Paraguay",
-      "countryCode": "PY",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "Noticias"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Albavisión",
-        "Grupo SNT"
       ]
     },
     {
@@ -29629,7 +29386,7 @@
       "id": "Canal25Jundiai.br",
       "name": "Canal 25 Jundiai",
       "logo": null,
-      "url": "https://cdn-tiva-stream01-msolutionbrasil-com-br.smartbit.co/hls/canal25/live.m3u8",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
       "country": "Brazil",
       "countryCode": "BR",
       "language_primary": null,
@@ -30567,26 +30324,6 @@
       ]
     },
     {
-      "id": "Canal6.sv",
-      "name": "Canal 6",
-      "logo": null,
-      "url": "http://45.167.2.101:8000/play/a0qs/index.m3u8",
-      "country": "El Salvador",
-      "countryCode": "SV",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Telecorporación Salvadoreña"
-      ]
-    },
-    {
       "id": "Canal6Panadish.gt",
       "name": "Canal 6 Panadish",
       "logo": null,
@@ -31132,26 +30869,6 @@
         "General"
       ],
       "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "Canal9LaUnion.sv",
-      "name": "Canal 9 La Union",
-      "logo": null,
-      "url": "http://45.167.2.101:8000/play/a0r5/index.m3u8",
-      "country": "El Salvador",
-      "countryCode": "SV",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Canal 9 La Unión"
-      ],
       "network": null,
       "owners": []
     },
@@ -32679,24 +32396,6 @@
       "altNames": [
         "Canal Sierra de Cádiz"
       ],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "CanalSTART.br",
-      "name": "Canal START",
-      "logo": null,
-      "url": "https://cdn-tiva-srv5-zcast-com-br.smartbit.co/canalstart/canalstart/playlist.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
       "network": null,
       "owners": []
     },
@@ -34902,24 +34601,6 @@
       "owners": []
     },
     {
-      "id": "CazadordeHomicidas.us",
-      "name": "Cazador de Homicidas",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-60ed5fb9c4716d0007d180c5.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": []
-    },
-    {
       "id": "CBTVMichoacan.mx",
       "name": "CB TV Michoacan",
       "logo": null,
@@ -35693,6 +35374,24 @@
       "owners": [
         "Roman Catholic Archdiocese of Cebu"
       ]
+    },
+    {
+      "id": "CCTVKunnamkulam.in",
+      "name": "CCTV Kunnamkulam",
+      "logo": null,
+      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
+      "country": "India",
+      "countryCode": "IN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
     },
     {
       "id": "CCTV1.cn",
@@ -37089,7 +36788,7 @@
       "id": "CGTNSpanish.cn",
       "name": "CGTN Spanish",
       "logo": null,
-      "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+      "url": "http://45.165.82.19/test/index.m3u8",
       "country": "China",
       "countryCode": "CN",
       "language_primary": null,
@@ -37642,26 +37341,6 @@
       "network": null,
       "owners": [
         "Free Media Holding"
-      ]
-    },
-    {
-      "id": "Channel5.uk",
-      "name": "Channel 5",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10105/playlist.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Paramount Networks UK & Australia"
       ]
     },
     {
@@ -38991,6 +38670,27 @@
       "owners": []
     },
     {
+      "id": "ChinaenVivo.cn",
+      "name": "China en Vivo",
+      "logo": null,
+      "url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8",
+      "country": "China",
+      "countryCode": "CN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Cultura",
+        "Documentales"
+      ],
+      "altNames": [],
+      "network": "China Global Television Network",
+      "owners": [
+        "China Media Group"
+      ]
+    },
+    {
       "id": "ChinaTravel.cn",
       "name": "China Travel",
       "logo": null,
@@ -39034,6 +38734,27 @@
       "network": null,
       "owners": [
         "China Meteorological Administration"
+      ]
+    },
+    {
+      "id": "ChineMerveille.cn",
+      "name": "Chine Merveille",
+      "logo": null,
+      "url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8",
+      "country": "China",
+      "countryCode": "CN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Cultura",
+        "Documentales"
+      ],
+      "altNames": [],
+      "network": "China Global Television Network",
+      "owners": [
+        "China Media Group"
       ]
     },
     {
@@ -42220,6 +41941,29 @@
       "owners": []
     },
     {
+      "id": "CloseUpChina.cn",
+      "name": "Close-Up China",
+      "logo": null,
+      "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
+      "country": "China",
+      "countryCode": "CN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Cultura",
+        "Documentales"
+      ],
+      "altNames": [
+        "العربية على"
+      ],
+      "network": "China Global Television Network",
+      "owners": [
+        "China Media Group"
+      ]
+    },
+    {
       "id": "CloudflareTV.us",
       "name": "Cloudflare TV",
       "logo": null,
@@ -43971,26 +43715,6 @@
       ]
     },
     {
-      "id": "ComedyCentral.es",
-      "name": "Comedy Central",
-      "logo": null,
-      "url": "http://90.170.214.40:9700/stream/avatel/comedycentral/master.m3u8",
-      "country": "Spain",
-      "countryCode": "ES",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "Comedia"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Paramount Neworks EMEAA"
-      ]
-    },
-    {
       "id": "ComedyCentral.fr",
       "name": "Comedy Central",
       "logo": null,
@@ -44440,7 +44164,7 @@
       "id": "ConcertChannel.us",
       "name": "Concert Channel",
       "logo": null,
-      "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8",
+      "url": "http://45.167.1.138:8000/play/a04i",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -45470,28 +45194,6 @@
       ],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "CrazyExGirlfriend.se",
-      "name": "Crazy Ex-Girlfriend",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-693ae5660eedebc8d5db6579.m3u8",
-      "country": "Sweden",
-      "countryCode": "SE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Comedia"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Viaplay Group AB (publ)",
-        "VIMN Nordic AB",
-        "Paramount Skydance Corporation"
-      ]
     },
     {
       "id": "CreaLaTV.mx",
@@ -47483,7 +47185,7 @@
       "id": "DaAi2.tw",
       "name": "DaAi 2",
       "logo": null,
-      "url": "http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8",
+      "url": "https://pulltv2.wanfudaluye.com/live/tv2.m3u8",
       "country": "Taiwan",
       "countryCode": "TW",
       "language_primary": null,
@@ -48343,7 +48045,7 @@
       "id": "DAZNCombat.uk",
       "name": "DAZN Combat",
       "logo": null,
-      "url": "https://jmp2.uk/plu-64805922536e0c0008a1a1e6.m3u8",
+      "url": "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8",
       "country": "United Kingdom",
       "countryCode": "UK",
       "language_primary": null,
@@ -49357,30 +49059,6 @@
       "owners": []
     },
     {
-      "id": "Deungemodre.se",
-      "name": "De unge modre",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-69172a4fcf4a1101befdd894.m3u8",
-      "country": "Sweden",
-      "countryCode": "SE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [
-        "De unge mødre"
-      ],
-      "network": "Pluto TV",
-      "owners": [
-        "Viaplay Group AB (publ)",
-        "VIMN Nordic AB",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "DeAKids.it",
       "name": "DeA Kids",
       "logo": null,
@@ -49836,7 +49514,7 @@
       "id": "DemaisTV.br",
       "name": "Demais TV",
       "logo": null,
-      "url": "https://cdn-tiva-stmv1-samcast-com-br.smartbit.co/demaistv6503/demaistv6503/playlist.m3u8",
+      "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8",
       "country": "Brazil",
       "countryCode": "BR",
       "language_primary": null,
@@ -50302,28 +49980,6 @@
       "network": null,
       "owners": [
         "Skydance Corporation"
-      ]
-    },
-    {
-      "id": "DetseneshowmedChristianFuhlendorff.se",
-      "name": "Det sene show med Christian Fuhlendorff",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-660d6bc10cd4630008f4a25a.m3u8",
-      "country": "Sweden",
-      "countryCode": "SE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Viaplay Group AB (publ)",
-        "VIMN Nordic AB",
-        "Paramount Skydance Corporation"
       ]
     },
     {
@@ -51014,6 +50670,26 @@
       ]
     },
     {
+      "id": "Digi4K.ro",
+      "name": "Digi 4K",
+      "logo": null,
+      "url": "http://92.5.166.217:3000/direct/2467663593",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "RCS & RDS"
+      ]
+    },
+    {
       "id": "DigiSport1.ro",
       "name": "Digi Sport 1",
       "logo": null,
@@ -51555,26 +51231,6 @@
       ]
     },
     {
-      "id": "DiscoveryChannel.nl",
-      "name": "Discovery Channel",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10015/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Skydance EMEA"
-      ]
-    },
-    {
       "id": "DiscoveryChannel.pl",
       "name": "Discovery Channel",
       "logo": null,
@@ -51621,26 +51277,6 @@
       "url": "http://stream.mcquack.net/177/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Skydance Corporation"
-      ]
-    },
-    {
-      "id": "DiscoveryChannel.uk",
-      "name": "Discovery Channel",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/11/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -51756,26 +51392,6 @@
       ]
     },
     {
-      "id": "DiscoveryHistory.uk",
-      "name": "Discovery History",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/12/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Skydance EMEA"
-      ]
-    },
-    {
       "id": "DiscoveryHomeHealthLatinAmerica.mx",
       "name": "Discovery Home & Health Latin America",
       "logo": null,
@@ -51808,26 +51424,6 @@
       "section": "infantil",
       "categories": [
         "Infantil"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Skydance Corporation"
-      ]
-    },
-    {
-      "id": "DiscoveryScienceEurope.uk",
-      "name": "Discovery Science Europe",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/9/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Ciencia"
       ],
       "altNames": [],
       "network": null,
@@ -51892,26 +51488,6 @@
       "altNames": [],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "DiscoveryTurbo.uk",
-      "name": "Discovery Turbo",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/13/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Automovilismo"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Skydance Corporation"
-      ]
     },
     {
       "id": "DiscoveryTurbo.us",
@@ -52038,26 +51614,6 @@
       "url": "http://88.212.15.50/live/test_disney/playlist.m3u8",
       "country": "Czech Republic",
       "countryCode": "CZ",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Infantil"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Disney Entertainment"
-      ]
-    },
-    {
-      "id": "DisneyChannel.de",
-      "name": "Disney Channel",
-      "logo": null,
-      "url": "http://109.85.181.77:9981/stream/channelid/652495718?profile=pass",
-      "country": "Germany",
-      "countryCode": "DE",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -52385,6 +51941,26 @@
       ]
     },
     {
+      "id": "DisneyTV.de",
+      "name": "Disney TV",
+      "logo": null,
+      "url": "https://s6.hopslan.com/disneyX/index.m3u8",
+      "country": "Germany",
+      "countryCode": "DE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "infantil",
+      "categories": [
+        "Infantil"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "The Walt Disney Company EMEA"
+      ]
+    },
+    {
       "id": "DisneyXD.pl",
       "name": "Disney XD",
       "logo": null,
@@ -52402,27 +51978,6 @@
       "network": null,
       "owners": [
         "The Walt Disney Company"
-      ]
-    },
-    {
-      "id": "DisneyXD.us",
-      "name": "Disney XD",
-      "logo": null,
-      "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Infantil"
-      ],
-      "altNames": [],
-      "network": "Disney Channels",
-      "owners": [
-        "The Walt Disney Company",
-        "Disney Kids & Family"
       ]
     },
     {
@@ -52944,7 +52499,7 @@
         "Educación"
       ],
       "altNames": [
-        "สถา���ีวิทยุโทรทัศน์การศึกษาทางไกลผ่านดาวเทียม"
+        "สถานีวิทยุโทรทัศน์การศึกษาทางไกลผ่านดาวเทียม"
       ],
       "network": null,
       "owners": [
@@ -53363,7 +52918,7 @@
       "id": "DocumentaryPlus.us",
       "name": "Documentary+",
       "logo": null,
-      "url": "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8",
+      "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -53932,6 +53487,26 @@
       ]
     },
     {
+      "id": "DoxaTV.ug",
+      "name": "Doxa TV",
+      "logo": null,
+      "url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8",
+      "country": "Uganda",
+      "countryCode": "UG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Religioso"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Impact Media Consortium"
+      ]
+    },
+    {
       "id": "DoyelTV.ca",
       "name": "Doyel TV",
       "logo": null,
@@ -54231,7 +53806,7 @@
       "id": "DreamWorksChannelAsia.us",
       "name": "DreamWorks Channel Asia",
       "logo": null,
-      "url": "http://nmk.ioapk.com:5050/4gtv-live017/index.m3u8",
+      "url": "https://cdn12.178.indevs.in/163189/dreamworks",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -55487,26 +55062,6 @@
       "network": null,
       "owners": [
         "eMedia Investments"
-      ]
-    },
-    {
-      "id": "E4.uk",
-      "name": "E4",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10113/playlist.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Channel Four Television Corporation"
       ]
     },
     {
@@ -57717,6 +57272,24 @@
       "owners": []
     },
     {
+      "id": "EmanuelTV.hn",
+      "name": "Emanuel TV",
+      "logo": null,
+      "url": "https://live2.teve.pro/live/emanueltv/index.m3u8",
+      "country": "Honduras",
+      "countryCode": "HN",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "Religioso"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "EMITV.ro",
       "name": "EMI TV",
       "logo": null,
@@ -59225,28 +58798,6 @@
       ]
     },
     {
-      "id": "ESPN.nl",
-      "name": "ESPN",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10041/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [
-        "ESPN 1"
-      ],
-      "network": null,
-      "owners": [
-        "Eredivisie Media & Marketing CV"
-      ]
-    },
-    {
       "id": "ESPN.us",
       "name": "ESPN",
       "logo": null,
@@ -59264,26 +58815,6 @@
       "network": null,
       "owners": [
         "ESPN Inc."
-      ]
-    },
-    {
-      "id": "ESPN2.nl",
-      "name": "ESPN 2",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10042/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Eredivisie Media & Marketing CV"
       ]
     },
     {
@@ -59345,26 +58876,6 @@
       "owners": []
     },
     {
-      "id": "ESPN3.nl",
-      "name": "ESPN 3",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10043/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Eredivisie Media & Marketing CV"
-      ]
-    },
-    {
       "id": "ESPN3LatinAmerica.us",
       "name": "ESPN 3 Latin America",
       "logo": null,
@@ -59407,26 +58918,6 @@
       "network": null,
       "owners": [
         "The Walt Disney Company Latin America"
-      ]
-    },
-    {
-      "id": "ESPN4.nl",
-      "name": "ESPN 4",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10044/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Eredivisie Media & Marketing CV"
       ]
     },
     {
@@ -60978,7 +60469,7 @@
       "id": "EuropaPlusTV.ru",
       "name": "Europa Plus TV",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/EuropaPlus/index.m3u8",
+      "url": "https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -61764,24 +61255,6 @@
       "owners": [
         "Star Hellenic Radio Television S.A."
       ]
-    },
-    {
-      "id": "ExtraTV42.cr",
-      "name": "Extra TV 42",
-      "logo": null,
-      "url": "https://d2n1wzrr0aogf5.cloudfront.net/ts:abr.m3u8",
-      "country": "Costa Rica",
-      "countryCode": "CR",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "ExtremaKidsTV.cr",
@@ -63442,26 +62915,6 @@
       "altNames": [],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "FilinfoTV.bf",
-      "name": "Filinfo TV",
-      "logo": null,
-      "url": "https://d2iqjnqfr8pv3b.cloudfront.net/out/v1/d09d2fc718404cd8bccd3eba2444dd70/index.m3u8",
-      "country": "Burkina Faso",
-      "countryCode": "BF",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Noticias"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Filinfo Group"
-      ]
     },
     {
       "id": "FilmArts.ar",
@@ -65733,29 +65186,6 @@
       "network": "Pluto TV",
       "owners": [
         "Pluto Inc.",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
-      "id": "FrasierBeruhmteGaste.de",
-      "name": "Frasier: Beruhmte Gaste",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-6790fa9e1cfc4aa96dfadcef.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Comedia"
-      ],
-      "altNames": [
-        "Frasier: Berühmte Gäste"
-      ],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
         "Paramount Skydance Corporation"
       ]
     },
@@ -71592,24 +71022,6 @@
       ]
     },
     {
-      "id": "H2HD.si",
-      "name": "H2 HD",
-      "logo": null,
-      "url": "https://lb.dstvmultimedia.com/HistoryChannel2/index.m3u8",
-      "country": "Slovenia",
-      "countryCode": "SI",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "HaTinhTV.vn",
       "name": "Ha Tinh TV",
       "logo": null,
@@ -72978,24 +72390,6 @@
       "owners": []
     },
     {
-      "id": "HCH.hn",
-      "name": "HCH",
-      "logo": null,
-      "url": "http://45.228.234.9:8000/play/a06t/index.m3u8",
-      "country": "Honduras",
-      "countryCode": "HN",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "Noticias"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "HCTVEducationalAccessChannel.us",
       "name": "HCTV Educational Access Channel",
       "logo": null,
@@ -74255,26 +73649,6 @@
       ]
     },
     {
-      "id": "History.nl",
-      "name": "History",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10022/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "A&E Networks Benelux"
-      ]
-    },
-    {
       "id": "History.pl",
       "name": "History",
       "logo": null,
@@ -74316,7 +73690,7 @@
       "id": "History.si",
       "name": "History",
       "logo": null,
-      "url": "https://lb.dstvmultimedia.com/HistoryChannel/index.m3u8",
+      "url": "https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true",
       "country": "Slovenia",
       "countryCode": "SI",
       "language_primary": null,
@@ -75437,26 +74811,6 @@
       ]
     },
     {
-      "id": "HOLAPlay.es",
-      "name": "HOLA! Play",
-      "logo": null,
-      "url": "https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8",
-      "country": "Spain",
-      "countryCode": "ES",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [
-        "¡HOLA! Play"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "HolaTVLatinAmerica.us",
       "name": "Hola! TV Latin America",
       "logo": null,
@@ -75731,24 +75085,6 @@
       "name": "Homes Under Hammer",
       "logo": null,
       "url": "https://all3media-homes-under-the-hammer-1-au.samsung.wurl.tv/playlist.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "series",
-      "categories": [
-        "Series"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": []
-    },
-    {
-      "id": "HomicideHunter.us",
-      "name": "Homicide Hunter",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-619e21b213ef6b0007d8c17a.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -81036,7 +80372,7 @@
       "id": "IronChef.us",
       "name": "Iron Chef",
       "logo": null,
-      "url": "https://jmp2.uk/plu-6582f8dadfed030008e5a93d.m3u8",
+      "url": "https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -86026,26 +85362,6 @@
       ]
     },
     {
-      "id": "Kavkaz24.ru",
-      "name": "Kavkaz 24",
-      "logo": null,
-      "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Кавказ 24"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "KawanuaTV.id",
       "name": "Kawanua TV",
       "logo": null,
@@ -86678,7 +85994,7 @@
       "id": "KetchupTV.us",
       "name": "Ketchup TV",
       "logo": null,
-      "url": "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -86698,7 +86014,7 @@
       "id": "KevinHartsLOLNetwork.us",
       "name": "Kevin Hart's LOL! Network",
       "logo": null,
-      "url": "https://d1kt53vrikzr5o.cloudfront.net/v1/lol_lolnetwork_5/samsungheadend_us/latest/main/hls/playlist.m3u8",
+      "url": "https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -90118,7 +89434,7 @@
       "id": "La2.es",
       "name": "La 2",
       "logo": null,
-      "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8",
+      "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
       "country": "Spain",
       "countryCode": "ES",
       "language_primary": "Español",
@@ -93088,26 +92404,6 @@
       "owners": []
     },
     {
-      "id": "LiderTV.br",
-      "name": "Lider TV",
-      "logo": null,
-      "url": "https://cdn-tiva-video08-logicahost-com-br.smartbit.co/lidertvssp/lidertvssp/playlist.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Líder TV"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "LiderTV.pe",
       "name": "Lider TV",
       "logo": null,
@@ -93243,26 +92539,6 @@
         "A+E Global Media",
         "Hearst Communications Inc.",
         "The Walt Disney Company"
-      ]
-    },
-    {
-      "id": "LifetimeAsia.us",
-      "name": "Lifetime Asia",
-      "logo": null,
-      "url": "http://nmk.ioapk.com:5050/4gtv-live029/index.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "A&E Networks Asia"
       ]
     },
     {
@@ -93726,24 +93002,6 @@
         "Pluto Inc.",
         "Paramount Skydance Corporation"
       ]
-    },
-    {
-      "id": "LiveMusicChannel.ru",
-      "name": "Live Music Channel",
-      "logo": null,
-      "url": "http://46.53.200.153:7777/play/Live_music_channel/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Música"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "LiveTimes.in",
@@ -102002,26 +101260,6 @@
       ]
     },
     {
-      "id": "MiExtranaObsesion.us",
-      "name": "Mi Extrana Obsesion",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-60e4573c9f963e00077ecf25.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "series",
-      "categories": [
-        "Series"
-      ],
-      "altNames": [
-        "Mi Extraña Obsesión"
-      ],
-      "network": "Pluto TV",
-      "owners": []
-    },
-    {
       "id": "MiMusicaHits.us",
       "name": "Mi Musica Hits",
       "logo": null,
@@ -103392,24 +102630,6 @@
       "owners": []
     },
     {
-      "id": "MizpaTV.sv",
-      "name": "Mizpa TV",
-      "logo": null,
-      "url": "http://45.167.2.101:8000/play/a0r7/index.m3u8",
-      "country": "El Salvador",
-      "countryCode": "SV",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "Religioso"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "MKSix.in",
       "name": "MK Six",
       "logo": null,
@@ -104022,26 +103242,6 @@
       ]
     },
     {
-      "id": "MOMOTV.tw",
-      "name": "MOMO TV",
-      "logo": null,
-      "url": "http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8",
-      "country": "Taiwan",
-      "countryCode": "TW",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Compras"
-      ],
-      "altNames": [
-        "MOMO購物台"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "MonacoInfo.mc",
       "name": "Monaco Info",
       "logo": null,
@@ -104586,28 +103786,6 @@
       ]
     },
     {
-      "id": "MoreTVScifi.de",
-      "name": "More TV Sci-fi",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-645e00d5d3fdde000829463a.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas",
-        "Series"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "MoreTVSitcoms.us",
       "name": "More TV Sitcoms",
       "logo": null,
@@ -104626,26 +103804,6 @@
       "owners": [
         "Pluto Inc.",
         "Paramount Skydance Corporation"
-      ]
-    },
-    {
-      "id": "More4.uk",
-      "name": "More4",
-      "logo": null,
-      "url": "http://82.47.42.44/stream/402/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "HM Government"
       ]
     },
     {
@@ -106413,28 +105571,6 @@
       ]
     },
     {
-      "id": "MTVGeordies.de",
-      "name": "MTV Geordies",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-627d3176d7dfa500077042f1.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Viacom International Inc.",
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "MTVGlobal.uk",
       "name": "MTV Global",
       "logo": null,
@@ -106949,6 +106085,90 @@
       "network": null,
       "owners": [
         "VGTRK"
+      ]
+    },
+    {
+      "id": "MulticableTVLasVegas.hn",
+      "name": "Multicable TV Las Vegas",
+      "logo": null,
+      "url": "https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8",
+      "country": "Honduras",
+      "countryCode": "HN",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Multicable de Honduras"
+      ]
+    },
+    {
+      "id": "MulticableTVMorazan.hn",
+      "name": "Multicable TV Morazan",
+      "logo": null,
+      "url": "https://restreamer.multicable.hn/memfs/3addf34d-2147-43f4-8cf0-dc021ec4fc09.m3u8",
+      "country": "Honduras",
+      "countryCode": "HN",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Multicable TV Morazán"
+      ],
+      "network": null,
+      "owners": [
+        "Multicable de Honduras"
+      ]
+    },
+    {
+      "id": "MulticableTVRioLindo.hn",
+      "name": "Multicable TV Rio Lindo",
+      "logo": null,
+      "url": "https://restreamer.multicable.hn/memfs/298ac7d0-10a0-4a8f-8bff-cb82c98eabd5.m3u8",
+      "country": "Honduras",
+      "countryCode": "HN",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Multicable TV Río Lindo"
+      ],
+      "network": null,
+      "owners": [
+        "Multicable de Honduras"
+      ]
+    },
+    {
+      "id": "MulticableTVSanAntonio.hn",
+      "name": "Multicable TV San Antonio",
+      "logo": null,
+      "url": "https://restreamer.multicable.hn/memfs/f77566c6-2137-4447-96dd-4a5aa063a7fd.m3u8",
+      "country": "Honduras",
+      "countryCode": "HN",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Multicable de Honduras"
       ]
     },
     {
@@ -109173,26 +108393,6 @@
       ]
     },
     {
-      "id": "NashKinopokaz.ru",
-      "name": "Nash Kinopokaz",
-      "logo": null,
-      "url": "http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [
-        "Наш Кинопоказ"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "NashaTema.ru",
       "name": "Nasha Tema",
       "logo": null,
@@ -109795,29 +108995,6 @@
       ],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "NationalGeographic.uk",
-      "name": "National Geographic",
-      "logo": null,
-      "url": "http://82.47.42.44/stream/405/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [
-        "National Geographic Channel",
-        "Nat Geo"
-      ],
-      "network": null,
-      "owners": [
-        "National Geographic Society"
-      ]
     },
     {
       "id": "NationalGeographic.us",
@@ -114019,26 +113196,6 @@
       ]
     },
     {
-      "id": "Nickelodeon.es",
-      "name": "Nickelodeon",
-      "logo": null,
-      "url": "http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8",
-      "country": "Spain",
-      "countryCode": "ES",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Infantil"
-      ],
-      "altNames": [],
-      "network": "Nickelodeon",
-      "owners": [
-        "Paramount Networks EMEAA"
-      ]
-    },
-    {
       "id": "Nickelodeon.fr",
       "name": "Nickelodeon",
       "logo": null,
@@ -115345,6 +114502,26 @@
         "General"
       ],
       "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "NMMediaChannelHD.in",
+      "name": "NM Media Channel HD",
+      "logo": null,
+      "url": "https://live.skystream.in/live/newmedia2924/index.m3u8",
+      "country": "India",
+      "countryCode": "IN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [
+        "New Media"
+      ],
       "network": null,
       "owners": []
     },
@@ -118967,6 +118144,26 @@
       "owners": [
         "Pluto Inc.",
         "Paramount Skydance Corporation"
+      ]
+    },
+    {
+      "id": "OgunStateTV.ng",
+      "name": "Ogun State TV",
+      "logo": null,
+      "url": "https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8",
+      "country": "Nigeria",
+      "countryCode": "NG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Ogun State Government"
       ]
     },
     {
@@ -126183,24 +125380,6 @@
       "owners": []
     },
     {
-      "id": "PicosaTV.hn",
-      "name": "Picosa TV",
-      "logo": null,
-      "url": "http://45.167.2.101:8000/play/a0sd/index.m3u8",
-      "country": "Honduras",
-      "countryCode": "HN",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "Música"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "PieraTV.es",
       "name": "Piera TV",
       "logo": null,
@@ -128272,27 +127451,6 @@
       ]
     },
     {
-      "id": "PlutoTVComedyTherapie.de",
-      "name": "Pluto TV Comedy Therapie",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-69b968ba255fecb01f602257.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Comedia"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "PlutoTVCompetencias.us",
       "name": "Pluto TV Competencias",
       "logo": null,
@@ -129034,27 +128192,6 @@
       ]
     },
     {
-      "id": "PlutoTVFerneGalaxien.de",
-      "name": "Pluto TV Ferne Galaxien",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-68ada46d5190a45dc9c45af1.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "PlutoTVFiccaoCientifica.us",
       "name": "Pluto TV Ficcao Cientifica",
       "logo": null,
@@ -129120,29 +128257,6 @@
       "owners": [
         "Viaplay Group AB (publ)",
         "VIMN Nordic AB",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
-      "id": "PlutoTVFilmAncoraPiuRomantici.de",
-      "name": "Pluto TV Film Ancora Piu Romantici",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-699d87093d5dba980705cca8.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [
-        "Pluto TV Film Ancora Più Romantici"
-      ],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
         "Paramount Skydance Corporation"
       ]
     },
@@ -129381,27 +128495,6 @@
       "categories": [
         "Cocina",
         "Documentales"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
-      "id": "PlutoTVFranBesteMamaMomente.de",
-      "name": "Pluto TV Fran: Beste Mama-Momente",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-69b968e011fc7b9e27c0d958.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Comedia"
       ],
       "altNames": [],
       "network": "Pluto TV",
@@ -129740,27 +128833,6 @@
       ]
     },
     {
-      "id": "PlutoTVHistorischeSerien.de",
-      "name": "Pluto TV Historische Serien",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-68ada3395190a45dc9c445cf.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "series",
-      "categories": [
-        "Series"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "PlutoTVHistory.us",
       "name": "Pluto TV History",
       "logo": null,
@@ -130085,30 +129157,6 @@
       ]
     },
     {
-      "id": "PlutoTVKaraokeporStingray.us",
-      "name": "Pluto TV Karaoke por Stingray",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-604b99d633a72b00078e05ad.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Música"
-      ],
-      "altNames": [
-        "Pluto TV Karaokê por Stingray",
-        "Karaoke por Stingray"
-      ],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto Inc.",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "PlutoTVKFOOD.us",
       "name": "Pluto TV KFOOD",
       "logo": null,
@@ -130371,27 +129419,6 @@
       ]
     },
     {
-      "id": "PlutoTVLaughsinSpanish.de",
-      "name": "Pluto TV Laughs in Spanish",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-69a554179a3f3bb488c7d2be.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Comedia"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "PlutoTVLegamiLetali.de",
       "name": "Pluto TV Legami Letali",
       "logo": null,
@@ -130470,29 +129497,6 @@
       "owners": []
     },
     {
-      "id": "PlutoTVMiObsesionFavorita.us",
-      "name": "Pluto TV Mi Obsesion Favorita",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-6109ab25b84d6a0007504886.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [
-        "Pluto TV Mi Obsesión Favorita"
-      ],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto Inc.",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "PlutoTVMilitary.us",
       "name": "Pluto TV Military",
       "logo": null,
@@ -130507,29 +129511,6 @@
         "Series"
       ],
       "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto Inc.",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
-      "id": "PlutoTVMinhaObsessaoFavorita.us",
-      "name": "Pluto TV Minha Obsessao Favorita",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-61843f5e491af10007f7eefa.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Educación"
-      ],
-      "altNames": [
-        "Pluto TV Minha Obsessão Favorita"
-      ],
       "network": "Pluto TV",
       "owners": [
         "Pluto Inc.",
@@ -130812,73 +129793,10 @@
       ]
     },
     {
-      "id": "PlutoTVNordicCrime.de",
-      "name": "Pluto TV Nordic Crime",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-67d984408d8dc3d7754dccf2.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "series",
-      "categories": [
-        "Series"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "PlutoTVNottidiPassione.de",
       "name": "Pluto TV Notti di Passione",
       "logo": null,
       "url": "https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
-      "id": "PlutoTVNottidiSangue.de",
-      "name": "Pluto TV Notti di Sangue",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-6911c92b4316999535eb1e08.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
-      "id": "PlutoTVNottidiTerrore.de",
-      "name": "Pluto TV Notti di Terrore",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-6911c8dd8caba6f046c5c5d5.m3u8",
       "country": "Germany",
       "countryCode": "DE",
       "language_primary": null,
@@ -131279,27 +130197,6 @@
       "network": "Pluto TV",
       "owners": [
         "Pluto Inc.",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
-      "id": "PlutoTVReportagen.de",
-      "name": "Pluto TV Reportagen",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-68ada3edf84960586ad31c7d.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
         "Paramount Skydance Corporation"
       ]
     },
@@ -132930,27 +131827,6 @@
       ]
     },
     {
-      "id": "PlutoTVWeihnachtenimSommer.de",
-      "name": "Pluto TV Weihnachten im Sommer",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-642ad072283aa4000806148c.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "PlutoTVWestern.de",
       "name": "Pluto TV Western",
       "logo": null,
@@ -133053,27 +131929,6 @@
       "altNames": [],
       "network": "Pluto TV",
       "owners": []
-    },
-    {
-      "id": "PlutoTVWorstofBundy.de",
-      "name": "Pluto TV Worst of Bundy",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-69b968ca1c36025fd0a3d92d.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Comedia"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
     },
     {
       "id": "PlutoTVZombies.de",
@@ -134812,6 +133667,29 @@
       ]
     },
     {
+      "id": "PravdaTUTLviv.ua",
+      "name": "PravdaTUT Lviv",
+      "logo": null,
+      "url": "http://138.201.201.47//playlist.php?id=pravda_lviv",
+      "country": "Ukraine",
+      "countryCode": "UA",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "ПравдаТУТ Львів",
+        "Truth is HERE Lviv"
+      ],
+      "network": null,
+      "owners": [
+        "Telekanal PravdaTUT Lviv Media Group"
+      ]
+    },
+    {
       "id": "Premialnoe.ru",
       "name": "Premialnoe",
       "logo": null,
@@ -135763,7 +134641,7 @@
       "id": "ProArena.ro",
       "name": "Pro Arena",
       "logo": null,
-      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0",
+      "url": "http://91.235.165.117:8001/play/a082/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -135804,26 +134682,6 @@
       "owners": []
     },
     {
-      "id": "ProCinema.ro",
-      "name": "Pro Cinema",
-      "logo": null,
-      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0",
-      "country": "Romania",
-      "countryCode": "RO",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Pro TV",
-      "owners": [
-        "Pro TV SRL"
-      ]
-    },
-    {
       "id": "ProLyubov.ru",
       "name": "Pro Lyubov",
       "logo": null,
@@ -135847,7 +134705,7 @@
       "id": "PROTV.ro",
       "name": "PRO TV",
       "logo": null,
-      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0",
+      "url": "http://91.235.165.117:8001/play/a08s/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -135890,7 +134748,7 @@
       "id": "PROTVInternational.ro",
       "name": "PRO TV International",
       "logo": null,
-      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0",
+      "url": "http://85.14.32.26:8800/udp/239.100.10.209:5000",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -136122,7 +134980,7 @@
       "id": "ProSiebenMaxx.de",
       "name": "ProSieben Maxx",
       "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10828/playlist.m3u8",
+      "url": "https://s6.hopslan.com/pro7maxxX/index.m3u8",
       "country": "Germany",
       "countryCode": "DE",
       "language_primary": null,
@@ -136162,7 +135020,7 @@
       "id": "PROTVNews.ro",
       "name": "PROTV News",
       "logo": null,
-      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-voyo-news/live_fullhd?offsetSeconds=0",
+      "url": "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -138104,24 +136962,6 @@
         "قناة قدسنا المرئية",
         " قدسنا"
       ],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "Quest.uk",
-      "name": "Quest",
-      "logo": null,
-      "url": "http://82.47.42.44/stream/385/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
       "network": null,
       "owners": []
     },
@@ -142540,46 +141380,6 @@
       ]
     },
     {
-      "id": "RakutenTVNordicFilms.es",
-      "name": "Rakuten TV Nordic Films",
-      "logo": null,
-      "url": "https://4aa9ef08b70d4b0c8f3519c5950b1930.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6303/master.m3u8",
-      "country": "Spain",
-      "countryCode": "ES",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [
-        "Rakuten TV Pohjois Elokuvat"
-      ],
-      "network": "Rakuten TV",
-      "owners": []
-    },
-    {
-      "id": "RakutenTVTopMovies.es",
-      "name": "Rakuten TV Top Movies",
-      "logo": null,
-      "url": "https://1d1b0d4cb6ae4c31985d13221795695b.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6057/master.m3u8",
-      "country": "Spain",
-      "countryCode": "ES",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Rakuten TV",
-      "owners": [
-        "Rakuten Group Inc."
-      ]
-    },
-    {
       "id": "RakutenViki.us",
       "name": "Rakuten Viki",
       "logo": null,
@@ -142846,6 +141646,27 @@
         "Religioso"
       ],
       "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "RAVEspanol.us",
+      "name": "RAV Espanol",
+      "logo": null,
+      "url": "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8",
+      "country": "United States",
+      "countryCode": "US",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "RAV Español",
+        "Real America’s Voice Español"
+      ],
       "network": null,
       "owners": []
     },
@@ -143484,7 +142305,7 @@
       "id": "RealMadridTV.es",
       "name": "Real Madrid TV",
       "logo": null,
-      "url": "https://jmp2.uk/plu-63dac28760bc8f0008a7654b.m3u8",
+      "url": "http://90.163.85.113:8093/stream/26/index.m3u8",
       "country": "Spain",
       "countryCode": "ES",
       "language_primary": "Español",
@@ -143714,24 +142535,6 @@
       "altNames": [
         "ערוץ הריאליטי"
       ],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "Really.uk",
-      "name": "Really",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/36/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
       "network": null,
       "owners": []
     },
@@ -144410,26 +143213,6 @@
       "owners": []
     },
     {
-      "id": "RedeMetropole.br",
-      "name": "Rede Metropole",
-      "logo": null,
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/metropole/index.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Rede Metrópole"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "RedeMinas.br",
       "name": "Rede Minas",
       "logo": null,
@@ -144464,26 +143247,6 @@
       "altNames": [],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "RedePremiumTV.br",
-      "name": "Rede Premium TV",
-      "logo": null,
-      "url": "https://cdn-tiva-stmv2-samcast-com-br.smartbit.co/leonardo9878/leonardo9878/playlist.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Rede Mundo de Comunicação"
-      ]
     },
     {
       "id": "RedeRC.br",
@@ -144738,24 +143501,6 @@
       "url": "https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8",
       "country": "Germany",
       "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "RegioTVDeBilt.nl",
-      "name": "Regio TV De Bilt",
-      "logo": null,
-      "url": "https://d3ud9qm9b5yby9.cloudfront.net/nlpo/clr-nlpo/76ecd122/index.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -146897,6 +145642,24 @@
       "owners": []
     },
     {
+      "id": "RomanTV.ro",
+      "name": "Roman TV",
+      "logo": null,
+      "url": "https://twitch.n4ri.xyz/romantv__/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "RomanaTVCanal42.do",
       "name": "Romana TV Canal 42",
       "logo": null,
@@ -147893,7 +146656,7 @@
       "id": "RTGTV.ru",
       "name": "RTG TV",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/a00u/index.m3u8",
+      "url": "http://s7.merlive.am/rtgtv/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -149918,46 +148681,10 @@
       "owners": []
     },
     {
-      "id": "RTVRijnmondExtra.nl",
-      "name": "RTV Rijnmond Extra",
-      "logo": null,
-      "url": "http://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv-extra/index.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "RTVRijnstreekTV.nl",
       "name": "RTV Rijnstreek TV",
       "logo": null,
       "url": "https://ms7.mx-cd.net/tv/290-3222276/RTV_Rijnstreek.smil/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "RTVSLOS.nl",
-      "name": "RTV SLOS",
-      "logo": null,
-      "url": "https://d3b6teev8t7bb2.cloudfront.net/nlpo/clr-nlpo/rtvslos/index.m3u8",
       "country": "Netherlands",
       "countryCode": "NL",
       "language_primary": null,
@@ -150577,26 +149304,6 @@
       "owners": [
         "Media-Content"
       ]
-    },
-    {
-      "id": "RussianExtremeUltra.ru",
-      "name": "Russian Extreme Ultra",
-      "logo": null,
-      "url": "http://46.53.200.153:7777/play/test_krask1/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [
-        "Russian Extreme ULTRA HD"
-      ],
-      "network": null,
-      "owners": []
     },
     {
       "id": "RussianMusicBox.ru",
@@ -152259,28 +150966,6 @@
       "owners": []
     },
     {
-      "id": "Samara24.ru",
-      "name": "Samara 24",
-      "logo": null,
-      "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/samara24-hd/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Самара 24"
-      ],
-      "network": "ВГТРК",
-      "owners": [
-        "ВГТРК"
-      ]
-    },
-    {
       "id": "SamaraGIS.ru",
       "name": "Samara-GIS",
       "logo": null,
@@ -153095,7 +151780,7 @@
       "id": "Saphire.ru",
       "name": "Saphire",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8",
+      "url": "http://77.232.131.211/Sapfir/manifest.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -154038,30 +152723,6 @@
       "altNames": [],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "Scorpion.de",
-      "name": "Scorpion",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-63d000ef4e83e700086e0d6c.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "series",
-      "categories": [
-        "Series"
-      ],
-      "altNames": [
-        "CBS Scorpion"
-      ],
-      "network": "Pluto TV",
-      "owners": [
-        "CBS Broadcasting Inc.",
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
     },
     {
       "id": "Scorpion.se",
@@ -155147,26 +153808,6 @@
       ]
     },
     {
-      "id": "SeriesClassic.br",
-      "name": "Series Classic",
-      "logo": null,
-      "url": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/serieclassic/serieclassic/playlist.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "series",
-      "categories": [
-        "Series"
-      ],
-      "altNames": [
-        "Séries Classic"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "SertaoTV.br",
       "name": "Sertao TV",
       "logo": null,
@@ -155995,7 +154636,7 @@
       "id": "ShansonTV.ru",
       "name": "Shanson TV",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/Shanson_TV/index.m3u8",
+      "url": "http://catchup.videoline.ru/shanson/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -156902,28 +155543,6 @@
       "owners": []
     },
     {
-      "id": "Sibir24.ru",
-      "name": "Sibir 24",
-      "logo": null,
-      "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Сибирь 24"
-      ],
-      "network": "ВГТРК",
-      "owners": [
-        "ВГТРК"
-      ]
-    },
-    {
       "id": "SIC.pt",
       "name": "SIC",
       "logo": null,
@@ -156942,26 +155561,6 @@
       "owners": [
         "Impresa"
       ]
-    },
-    {
-      "id": "SICAltaDefinicao.pt",
-      "name": "SIC Alta Definicao",
-      "logo": null,
-      "url": "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8",
-      "country": "Portugal",
-      "countryCode": "PT",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "SIC Alta Definição"
-      ],
-      "network": null,
-      "owners": []
     },
     {
       "id": "SICMulher.pt",
@@ -157024,24 +155623,6 @@
       "owners": [
         "Impresa"
       ]
-    },
-    {
-      "id": "SICReplay.pt",
-      "name": "SIC Replay",
-      "logo": null,
-      "url": "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8",
-      "country": "Portugal",
-      "countryCode": "PT",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "SICTV.br",
@@ -157499,6 +156080,24 @@
       "owners": [
         "Dolphin Media House"
       ]
+    },
+    {
+      "id": "SionTV.ar",
+      "name": "Sion TV",
+      "logo": null,
+      "url": "https://tv.streamcasthd.com:3536/live/siontvlive.m3u8",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "Religioso"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
     },
     {
       "id": "SipingTV.cn",
@@ -158407,132 +157006,6 @@
       "owners": []
     },
     {
-      "id": "SkySport1.nz",
-      "name": "Sky Sport 1",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/44/index.m3u8",
-      "country": "New Zealand",
-      "countryCode": "NZ",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SkySport2.nz",
-      "name": "Sky Sport 2",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/45/index.m3u8",
-      "country": "New Zealand",
-      "countryCode": "NZ",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SkySport3.nz",
-      "name": "Sky Sport 3",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/46/index.m3u8",
-      "country": "New Zealand",
-      "countryCode": "NZ",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SkySport4.nz",
-      "name": "Sky Sport 4",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/51/index.m3u8",
-      "country": "New Zealand",
-      "countryCode": "NZ",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SkySport7.nz",
-      "name": "Sky Sport 7",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/50/index.m3u8",
-      "country": "New Zealand",
-      "countryCode": "NZ",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SkySport8.nz",
-      "name": "Sky Sport 8",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/70/index.m3u8",
-      "country": "New Zealand",
-      "countryCode": "NZ",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SkySport9.nz",
-      "name": "Sky Sport 9",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/52/index.m3u8",
-      "country": "New Zealand",
-      "countryCode": "NZ",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "SkySportF1.de",
       "name": "Sky Sport F1",
       "logo": null,
@@ -158613,24 +157086,6 @@
       "url": "http://94.130.48.67:8042/stream/49/index.m3u8",
       "country": "Germany",
       "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SkySportSelect.nz",
-      "name": "Sky Sport Select",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/53/index.m3u8",
-      "country": "New Zealand",
-      "countryCode": "NZ",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -158975,24 +157430,6 @@
       "section": "deportes",
       "categories": [
         "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "SlotstadTV.nl",
-      "name": "Slotstad TV",
-      "logo": null,
-      "url": "https://d3eq9mufmyqgh4.cloudfront.net/nlpo/clr-nlpo/slotstadtv/index.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
       ],
       "altNames": [],
       "network": null,
@@ -163292,29 +161729,6 @@
       ]
     },
     {
-      "id": "STARChannel.nl",
-      "name": "STAR Channel",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10012/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [
-        "Fox",
-        "FOX"
-      ],
-      "network": null,
-      "owners": [
-        "Eredivisie Media & Marketing CV"
-      ]
-    },
-    {
       "id": "StarChannelInternational.gr",
       "name": "Star Channel International",
       "logo": null,
@@ -164891,7 +163305,7 @@
       "id": "StoriesbyAMC.us",
       "name": "Stories by AMC",
       "logo": null,
-      "url": "https://jmp2.uk/plu-62f2ce24f328e00007e7f55a.m3u8",
+      "url": "https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -165727,27 +164141,6 @@
       "altNames": [],
       "network": "Jawa Pos Multimedia",
       "owners": []
-    },
-    {
-      "id": "SummerofMovies.us",
-      "name": "Summer of Movies",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto Inc.",
-        "Paramount Skydance Corporation"
-      ]
     },
     {
       "id": "SUMtvEnglish.us",
@@ -166673,7 +165066,7 @@
       "id": "SurauTV.id",
       "name": "Surau TV",
       "logo": null,
-      "url": "http://ikitv.sqn.at:8000/play/a00l/index.m3u8",
+      "url": "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8",
       "country": "Indonesia",
       "countryCode": "ID",
       "language_primary": null,
@@ -167009,7 +165402,7 @@
       "id": "SVPlus.sv",
       "name": "SV+",
       "logo": null,
-      "url": "http://45.167.2.101:8000/play/a0qx/index.m3u8",
+      "url": "http://186.33.26.18:8000/play/a0qx/index.m3u8",
       "country": "El Salvador",
       "countryCode": "SV",
       "language_primary": "Español",
@@ -167238,26 +165631,6 @@
         "VIMN Nordic AB",
         "Paramount Skydance Corporation"
       ]
-    },
-    {
-      "id": "SvetloeTV.by",
-      "name": "Svetloe TV",
-      "logo": null,
-      "url": "http://46.53.200.153:7777/play/svetloetv/index.m3u8",
-      "country": "Belarus",
-      "countryCode": "BY",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Светлое ТВ"
-      ],
-      "network": null,
-      "owners": []
     },
     {
       "id": "SVGTV.vc",
@@ -173714,7 +172087,7 @@
       "id": "Teletubbies.uk",
       "name": "Teletubbies",
       "logo": null,
-      "url": "https://jmp2.uk/plu-64e50055286f6b000838c067.m3u8",
+      "url": "https://jmp2.uk/plu-66a10eeb46762a0008201e85.m3u8",
       "country": "United Kingdom",
       "countryCode": "UK",
       "language_primary": null,
@@ -174593,6 +172966,24 @@
       "owners": []
     },
     {
+      "id": "TelpinTVCanal2HD.ar",
+      "name": "Telpin TV Canal 2 HD",
+      "logo": null,
+      "url": "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "Telplus.ru",
       "name": "Telplus",
       "logo": null,
@@ -174941,7 +173332,7 @@
       "id": "TerraMaterWILD.de",
       "name": "Terra Mater WILD",
       "logo": null,
-      "url": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8",
+      "url": "https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9UZXJyYU1hdGVyV2lsZF9ITFM/playlist.m3u8",
       "country": "Germany",
       "countryCode": "DE",
       "language_primary": null,
@@ -176861,27 +175252,6 @@
       "owners": []
     },
     {
-      "id": "TheYellowCouchwithJeremyLynch.de",
-      "name": "The Yellow Couch with Jeremy Lynch",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-68e8ffee9d1d49e672fe790f.m3u8",
-      "country": "Germany",
-      "countryCode": "DE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": "Pluto TV",
-      "owners": [
-        "Pluto TV Europe GmbH",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "TheYoungTurks.us",
       "name": "The Young Turks",
       "logo": null,
@@ -177269,24 +175639,6 @@
       "url": "http://168.196.127.137:6001/play/a0ay/index.m3u8",
       "country": "Honduras",
       "countryCode": "HN",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "TigoSports.sv",
-      "name": "Tigo Sports",
-      "logo": null,
-      "url": "http://45.167.2.101:8000/play/a0pp/index.m3u8",
-      "country": "El Salvador",
-      "countryCode": "SV",
       "language_primary": "Español",
       "is_spanish": true,
       "is_adult": false,
@@ -178297,28 +176649,6 @@
       "owners": []
     },
     {
-      "id": "TN23.gt",
-      "name": "TN23",
-      "logo": null,
-      "url": "https://d3qt8k30mpy8xx.cloudfront.net/ts:abr.m3u8",
-      "country": "Guatemala",
-      "countryCode": "GT",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "Noticias"
-      ],
-      "altNames": [
-        "Todo Noticias 23"
-      ],
-      "network": null,
-      "owners": [
-        "Albavisión"
-      ]
-    },
-    {
       "id": "TN8.ni",
       "name": "TN8",
       "logo": null,
@@ -178684,100 +177014,6 @@
       ]
     },
     {
-      "id": "TNTSports1.uk",
-      "name": "TNT Sports 1",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/1/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [
-        "BT Sport 1"
-      ],
-      "network": null,
-      "owners": [
-        "Skydance Corporation",
-        "BT Group"
-      ]
-    },
-    {
-      "id": "TNTSports2.uk",
-      "name": "TNT Sports 2",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/2/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [
-        "BT Sport 2"
-      ],
-      "network": null,
-      "owners": [
-        "Skydance Corporation",
-        "BT Group"
-      ]
-    },
-    {
-      "id": "TNTSports3.uk",
-      "name": "TNT Sports 3",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/3/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [
-        "BT Sport 3"
-      ],
-      "network": null,
-      "owners": [
-        "Skydance Corporation",
-        "BT Group"
-      ]
-    },
-    {
-      "id": "TNTSports4.uk",
-      "name": "TNT Sports 4",
-      "logo": null,
-      "url": "http://37.49.224.5/stream/4/index.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [
-        "BT Sport 4",
-        "BT Sport ESPN",
-        "ESPN"
-      ],
-      "network": null,
-      "owners": [
-        "Skydance Corporation",
-        "BT Group"
-      ]
-    },
-    {
       "id": "TNTSportsPremium.cl",
       "name": "TNT Sports Premium",
       "logo": null,
@@ -178846,7 +177082,7 @@
       "id": "TNTV.pf",
       "name": "TNTV",
       "logo": null,
-      "url": "https://tntv-samsung-fr.amagi.tv/playlist.m3u8",
+      "url": "https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8",
       "country": "French Polynesia",
       "countryCode": "PF",
       "language_primary": null,
@@ -179479,26 +177715,6 @@
         "Música"
       ],
       "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "TopMoviesPolska.pl",
-      "name": "Top Movies Polska",
-      "logo": null,
-      "url": "https://top-movies-rakuten-tv-pl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6059/master.m3u8",
-      "country": "Poland",
-      "countryCode": "PL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Rakuten TV - Top Movies Polska"
-      ],
       "network": null,
       "owners": []
     },
@@ -180564,31 +178780,6 @@
       ]
     },
     {
-      "id": "TransformersTV.us",
-      "name": "Transformers TV",
-      "logo": null,
-      "url": "https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Infantil"
-      ],
-      "altNames": [
-        "Transformers",
-        "Nickelodeon Transformers TV"
-      ],
-      "network": "Pluto TV",
-      "owners": [
-        "Viacom International Inc.",
-        "Pluto Inc.",
-        "Paramount Skydance Corporation"
-      ]
-    },
-    {
       "id": "TransMedia.bo",
       "name": "TransMedia",
       "logo": null,
@@ -181633,7 +179824,7 @@
       "id": "TRTMuzik.tr",
       "name": "TRT Muzik",
       "logo": null,
-      "url": "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8",
+      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
       "country": "Turkiye",
       "countryCode": "TR",
       "language_primary": null,
@@ -182818,7 +181009,7 @@
       "id": "TV21International.ru",
       "name": "TV 21 International",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/TV-21M/index.m3u8",
+      "url": "http://stream.mcquack.net/152/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -183053,24 +181244,6 @@
       "section": "general",
       "categories": [
         "Noticias"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "TVAdorar.br",
-      "name": "TV Adorar",
-      "logo": null,
-      "url": "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/tvadorar/index.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
       ],
       "altNames": [],
       "network": null,
@@ -184075,24 +182248,6 @@
       "section": "español",
       "categories": [
         "Música"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "TVCarioca.br",
-      "name": "TV Carioca",
-      "logo": null,
-      "url": "https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
       ],
       "altNames": [],
       "network": null,
@@ -185149,24 +183304,6 @@
       "name": "TV Gazeta",
       "logo": null,
       "url": "http://186.219.52.187/gazeta/index.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "TVGazin.br",
-      "name": "TV Gazin",
-      "logo": null,
-      "url": "https://cdn-tiva-video09-logicahost-com-br.smartbit.co/tvgazin/tvgazin/playlist.m3u8",
       "country": "Brazil",
       "countryCode": "BR",
       "language_primary": null,
@@ -186432,10 +184569,10 @@
       "owners": []
     },
     {
-      "id": "TVMeio.br",
-      "name": "TV Meio",
+      "id": "TVMegaBrejo.br",
+      "name": "TV Mega Brejo",
       "logo": null,
-      "url": "https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8",
+      "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8",
       "country": "Brazil",
       "countryCode": "BR",
       "language_primary": null,
@@ -186443,7 +184580,7 @@
       "is_adult": false,
       "section": "general",
       "categories": [
-        "General"
+        "Entretenimiento"
       ],
       "altNames": [],
       "network": null,
@@ -186492,24 +184629,6 @@
       "url": "https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8",
       "country": "Slovakia",
       "countryCode": "SK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "TVMon.br",
-      "name": "TV Mon",
-      "logo": null,
-      "url": "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/tvmon/tvmon/playlist.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -195488,6 +193607,26 @@
       "owners": []
     },
     {
+      "id": "UncionTV.hn",
+      "name": "Uncion TV",
+      "logo": null,
+      "url": "https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8",
+      "country": "Honduras",
+      "countryCode": "HN",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "Religioso"
+      ],
+      "altNames": [
+        "Unción TV"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "UndercoverBossGlobal.us",
       "name": "Undercover Boss Global",
       "logo": null,
@@ -196474,28 +194613,6 @@
       "altNames": [],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "Ural24.ru",
-      "name": "Ural 24",
-      "logo": null,
-      "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Урал 24"
-      ],
-      "network": "ВГТРК",
-      "owners": [
-        "ВГТРК"
-      ]
     },
     {
       "id": "UranioTV.pe",
@@ -197497,6 +195614,26 @@
       ]
     },
     {
+      "id": "VantageXmas.ee",
+      "name": "Vantage Xmas",
+      "logo": null,
+      "url": "https://hls.lulzy.eu/vxmas_1080/index.m3u8",
+      "country": "Estonia",
+      "countryCode": "EE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Música"
+      ],
+      "altNames": [],
+      "network": "Vantage Television",
+      "owners": [
+        "Lulzy Broadcasting OÜ"
+      ]
+    },
+    {
       "id": "VarzeshTV.ir",
       "name": "Varzesh TV",
       "logo": null,
@@ -198386,30 +196523,6 @@
       "owners": []
     },
     {
-      "id": "VeronicaDisneyJr.nl",
-      "name": "Veronica / Disney Jr.",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10011/playlist.m3u8",
-      "country": "Netherlands",
-      "countryCode": "NL",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Entretenimiento",
-        "Infantil"
-      ],
-      "altNames": [
-        "Veronica",
-        "Disney Jr."
-      ],
-      "network": null,
-      "owners": [
-        "Talpa Network"
-      ]
-    },
-    {
       "id": "VersoTV.cl",
       "name": "Verso TV",
       "logo": null,
@@ -198473,7 +196586,7 @@
       "id": "Vevo70s.us",
       "name": "Vevo '70s",
       "logo": null,
-      "url": "https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8",
+      "url": "https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -198491,7 +196604,7 @@
       "id": "Vevo80s.us",
       "name": "Vevo '80s",
       "logo": null,
-      "url": "https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8",
+      "url": "https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -198509,7 +196622,7 @@
       "id": "Vevo90s.us",
       "name": "Vevo '90s",
       "logo": null,
-      "url": "https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8",
+      "url": "https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -198527,7 +196640,7 @@
       "id": "Vevo2K.us",
       "name": "Vevo 2K",
       "logo": null,
-      "url": "https://d1s6jz7jeei17.cloudfront.net/playlist/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8",
+      "url": "https://jmp2.uk/plu-5fd7bca3e0a4ee0007a38e8c.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -198545,7 +196658,7 @@
       "id": "VevoCountry.us",
       "name": "Vevo Country",
       "logo": null,
-      "url": "https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8",
+      "url": "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -198599,7 +196712,7 @@
       "id": "VevoPop.us",
       "name": "Vevo Pop",
       "logo": null,
-      "url": "https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8",
+      "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -198635,7 +196748,7 @@
       "id": "VevoRetroRock.us",
       "name": "Vevo Retro Rock",
       "logo": null,
-      "url": "https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8",
+      "url": "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -199013,24 +197126,6 @@
       "owners": []
     },
     {
-      "id": "ViasatExplore.si",
-      "name": "Viasat Explore",
-      "logo": null,
-      "url": "https://lb.dstvmultimedia.com/ViasatExplore/index.m3u8",
-      "country": "Slovenia",
-      "countryCode": "SI",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "ViasatExplore.ua",
       "name": "Viasat Explore",
       "logo": null,
@@ -199133,24 +197228,6 @@
       "url": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8",
       "country": "Romania",
       "countryCode": "RO",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "ViasatHistory.si",
-      "name": "Viasat History",
-      "logo": null,
-      "url": "https://lb.dstvmultimedia.com/ViasatHistory/index.m3u8",
-      "country": "Slovenia",
-      "countryCode": "SI",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -199374,24 +197451,6 @@
       "url": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vnature/usergenrnd2g9eqk.m3u8",
       "country": "Romania",
       "countryCode": "RO",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "ViasatNature.si",
-      "name": "Viasat Nature",
-      "logo": null,
-      "url": "https://lb.dstvmultimedia.com/ViasatNature/index.m3u8",
-      "country": "Slovenia",
-      "countryCode": "SI",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -199732,7 +197791,7 @@
       "id": "vijuExplore.ru",
       "name": "viju Explore",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/a01i/index.m3u8",
+      "url": "http://stream.mcquack.net/239/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -199754,7 +197813,7 @@
       "id": "vijuHistory.ru",
       "name": "viju History",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/a01j/index.m3u8",
+      "url": "http://178.124.179.122:8080/HistoryHD/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -199798,7 +197857,7 @@
       "id": "vijuTV1000.ru",
       "name": "viju TV1000",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/TV_1000/index.m3u8",
+      "url": "http://stream.mcquack.net/110/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -199839,48 +197898,6 @@
       ]
     },
     {
-      "id": "vijuTV1000novella.ru",
-      "name": "viju TV1000 novella",
-      "logo": null,
-      "url": "http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [
-        "viju TV1000 новелла"
-      ],
-      "network": null,
-      "owners": [
-        "National Media Group"
-      ]
-    },
-    {
-      "id": "vijuTV1000romantica.ru",
-      "name": "viju TV1000 romantica",
-      "logo": null,
-      "url": "http://46.53.200.153:7777/play/Viju_Drama/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "series",
-      "categories": [
-        "Series"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "National Media Group"
-      ]
-    },
-    {
       "id": "vijuTV1000russkoe.ru",
       "name": "viju TV1000 russkoe",
       "logo": null,
@@ -199908,7 +197925,7 @@
       "id": "vijuPlusComedy.ru",
       "name": "viju+ Comedy",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8",
+      "url": "http://stream.mcquack.net/201/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -199931,7 +197948,7 @@
       "id": "vijuPlusMegahit.ru",
       "name": "viju+ Megahit",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8",
+      "url": "http://stream.mcquack.net/200/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -199976,7 +197993,7 @@
       "id": "vijuPlusPremiere.ru",
       "name": "viju+ Premiere",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8",
+      "url": "http://stream.mcquack.net/202/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -199999,7 +198016,7 @@
       "id": "vijuPlusSerial.ru",
       "name": "viju+ Serial",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8",
+      "url": "http://stream.mcquack.net/311/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -200021,7 +198038,7 @@
       "id": "vijuPlusSport.ru",
       "name": "viju+ Sport",
       "logo": null,
-      "url": "http://46.53.200.153:7777/play/a01l/index.m3u8",
+      "url": "https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -201296,26 +199313,6 @@
       "owners": []
     },
     {
-      "id": "Volgograd24.ru",
-      "name": "Volgograd 24",
-      "logo": null,
-      "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/russia1-hd/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Волгоград 24"
-      ],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "VolgyhidTV.hu",
       "name": "Volgyhid TV",
       "logo": null,
@@ -201491,7 +199488,7 @@
       "id": "Vostok24.ru",
       "name": "Vostok 24",
       "logo": null,
-      "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8",
+      "url": "http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -201651,7 +199648,7 @@
       "id": "VoyoEvents.ro",
       "name": "Voyo Events",
       "logo": null,
-      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0",
+      "url": "http://89.45.22.101:8011/play/a001/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -201806,62 +199803,6 @@
       "url": "https://vsin-sgrewind.streamguys1.com/scte/live-2k/playlist.m3u8",
       "country": "United States",
       "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "VTM.be",
-      "name": "VTM",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10033/playlist.m3u8",
-      "country": "Belgium",
-      "countryCode": "BE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "VTM3.be",
-      "name": "VTM 3",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10037/playlist.m3u8",
-      "country": "Belgium",
-      "countryCode": "BE",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "DPG Media"
-      ]
-    },
-    {
-      "id": "VTM4.be",
-      "name": "VTM 4",
-      "logo": null,
-      "url": "https://lb.iptvnetwork.net/ls28/10038/playlist.m3u8",
-      "country": "Belgium",
-      "countryCode": "BE",
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
@@ -205768,24 +203709,6 @@
       "owners": []
     },
     {
-      "id": "YAAAS.uk",
-      "name": "YAAAS!",
-      "logo": null,
-      "url": "https://d3knqoaufvjug3.cloudfront.net/yas.m3u8",
-      "country": "United Kingdom",
-      "countryCode": "UK",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Infantil"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "YachtingTV.cz",
       "name": "Yachting TV",
       "logo": null,
@@ -206867,28 +204790,6 @@
       "altNames": [],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "Zapad24.ru",
-      "name": "Zapad 24",
-      "logo": null,
-      "url": "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Запад 24"
-      ],
-      "network": "ВГТРК",
-      "owners": [
-        "ВГТРК"
-      ]
     },
     {
       "id": "ZapadoslovenskaTV.sk",
@@ -210066,66 +207967,66 @@
     {
       "id": "deportes",
       "name": "Deportes",
-      "count": 465
+      "count": 447
     },
     {
       "id": "peliculas",
       "name": "Películas",
-      "count": 635
+      "count": 622
     },
     {
       "id": "series",
       "name": "Series",
-      "count": 335
+      "count": 328
     },
     {
       "id": "infantil",
       "name": "Infantil",
-      "count": 450
+      "count": 444
     },
     {
       "id": "español",
       "name": "Español",
-      "count": 1859
+      "count": 1858
     },
     {
       "id": "general",
       "name": "General",
-      "count": 6807
+      "count": 6748
     }
   ],
   "stats": {
-    "total": 32061,
-    "withStreams": 10629,
-    "spanish": 2003,
+    "total": 32077,
+    "withStreams": 10525,
+    "spanish": 1997,
     "adult": 78,
     "bySection": {
-      "peliculas": 635,
-      "general": 6807,
-      "español": 1859,
-      "infantil": 450,
-      "series": 335,
-      "deportes": 465
+      "peliculas": 622,
+      "general": 6748,
+      "español": 1858,
+      "infantil": 444,
+      "series": 328,
+      "deportes": 447
     },
     "topCountries": [
       {
         "code": "US",
-        "count": 1668,
+        "count": 1658,
         "name": "United States"
       },
       {
         "code": "IN",
-        "count": 781,
+        "count": 783,
         "name": "India"
       },
       {
         "code": "RU",
-        "count": 482,
+        "count": 469,
         "name": "Russia"
       },
       {
         "code": "DE",
-        "count": 377,
+        "count": 360,
         "name": "Germany"
       },
       {
@@ -210135,7 +208036,7 @@
       },
       {
         "code": "BR",
-        "count": 282,
+        "count": 271,
         "name": "Brazil"
       },
       {
@@ -210145,21 +208046,21 @@
       },
       {
         "code": "ES",
-        "count": 241,
+        "count": 235,
         "name": "Spain"
       },
       {
         "code": "RO",
-        "count": 216,
+        "count": 217,
         "name": "Romania"
       },
       {
-        "code": "UK",
-        "count": 215,
-        "name": "United Kingdom"
+        "code": "FR",
+        "count": 208,
+        "name": "France"
       }
     ]
   },
-  "lastUpdated": "2026-12-01T12:23:39.885Z",
+  "lastUpdated": "2026-12-02T18:36:26.914Z",
   "source": "orion-stream"
 }
