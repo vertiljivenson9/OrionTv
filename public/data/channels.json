@@ -4865,7 +4865,7 @@
       "id": "ABCNewsLive2.us",
       "name": "ABC News Live 2",
       "logo": null,
-      "url": "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8",
       "country": "United States",
       "countryCode": "US",
       "language_primary": null,
@@ -7543,6 +7543,24 @@
       "section": "español",
       "categories": [
         "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "AirConnectTV.fr",
+      "name": "Air Connect TV",
+      "logo": null,
+      "url": "https://tv.airconnectradio.com/live.m3u8",
+      "country": "France",
+      "countryCode": "FR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Música"
       ],
       "altNames": [],
       "network": null,
@@ -14768,29 +14786,6 @@
       ]
     },
     {
-      "id": "ART.gr",
-      "name": "ART",
-      "logo": null,
-      "url": "https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8",
-      "country": "Greece",
-      "countryCode": "GR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Cultura"
-      ],
-      "altNames": [
-        "Τηλεάστυ",
-        "Άστυ Ράδιο Τηλεόραση"
-      ],
-      "network": null,
-      "owners": [
-        "City News S.A."
-      ]
-    },
-    {
       "id": "ART.ru",
       "name": "ART",
       "logo": null,
@@ -17383,6 +17378,26 @@
       "owners": [
         "Stream"
       ]
+    },
+    {
+      "id": "AvtoradioUkraine.ua",
+      "name": "Avtoradio Ukraine",
+      "logo": null,
+      "url": "http://138.201.201.47//playlist.php?id=avtoradio_fm",
+      "country": "Ukraine",
+      "countryCode": "UA",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Automovilismo"
+      ],
+      "altNames": [
+        "Авторадіо Украина"
+      ],
+      "network": null,
+      "owners": []
     },
     {
       "id": "AwaazIndiaTV.in",
@@ -34581,6 +34596,26 @@
       "owners": []
     },
     {
+      "id": "CaviTV.gn",
+      "name": "Cavi TV",
+      "logo": null,
+      "url": "https://broadlio.com/hls/tv/cavi-tv.m3u8",
+      "country": "Guinea",
+      "countryCode": "GN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Groupe Cavi Médias"
+      ]
+    },
+    {
       "id": "CayTV.tr",
       "name": "Cay TV",
       "logo": null,
@@ -39785,26 +39820,6 @@
       "owners": []
     },
     {
-      "id": "CinePlus.ua",
-      "name": "Cine+",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Volia"
-      ]
-    },
-    {
       "id": "CinePlusClassic.fr",
       "name": "Cine+ Classic",
       "logo": null,
@@ -39848,66 +39863,6 @@
       "network": null,
       "owners": [
         "Canal+ Group"
-      ]
-    },
-    {
-      "id": "CinePlusHit.ua",
-      "name": "Cine+ Hit",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=539&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw==",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Volia"
-      ]
-    },
-    {
-      "id": "CinePlusKids.ua",
-      "name": "Cine+ Kids",
-      "logo": null,
-      "url": "http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Infantil"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Volia"
-      ]
-    },
-    {
-      "id": "CinePlusLegend.ua",
-      "name": "Cine+ Legend",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ==",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Volia"
       ]
     },
     {
@@ -51771,6 +51726,26 @@
       ]
     },
     {
+      "id": "DisneyChannelEMEA.uk",
+      "name": "Disney Channel EMEA",
+      "logo": null,
+      "url": "http://5.57.74.130/Disney/index.m3u8",
+      "country": "United Kingdom",
+      "countryCode": "UK",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "infantil",
+      "categories": [
+        "Infantil"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Disney Entertainment"
+      ]
+    },
+    {
       "id": "DisneyChannelLatinAmerica.ar",
       "name": "Disney Channel Latin America",
       "logo": null,
@@ -53347,25 +53322,6 @@
         "Pluto Inc.",
         "Paramount Skydance Corporation"
       ]
-    },
-    {
-      "id": "Doraemon.us",
-      "name": "Doraemon",
-      "logo": null,
-      "url": "https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8",
-      "country": "United States",
-      "countryCode": "US",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Animación",
-        "Infantil"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "Dorama.ru",
@@ -64467,7 +64423,7 @@
       "id": "Formula1AntenaPlay.ro",
       "name": "Formula 1 AntenaPlay",
       "logo": null,
-      "url": "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8",
+      "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -64485,7 +64441,7 @@
       "id": "Formula2AntenaPlay.ro",
       "name": "Formula 2 AntenaPlay",
       "logo": null,
-      "url": "https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8",
+      "url": "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -68494,6 +68450,26 @@
       "owners": []
     },
     {
+      "id": "GMDTV.gn",
+      "name": "GMD TV",
+      "logo": null,
+      "url": "https://srv1964792.hstgr.cloud/tv/index.m3u8",
+      "country": "Guinea",
+      "countryCode": "GN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Guinée Media Direct"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "GMM25.th",
       "name": "GMM 25",
       "logo": null,
@@ -70676,6 +70652,27 @@
         "Estilo de Vida"
       ],
       "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "GuineeTV1.gn",
+      "name": "Guinee TV1",
+      "logo": null,
+      "url": "https://playtv4k.live/live/gtv1/index.m3u8",
+      "country": "Guinea",
+      "countryCode": "GN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [
+        "Guinée TV1",
+        "GTV1"
+      ],
       "network": null,
       "owners": []
     },
@@ -76943,6 +76940,24 @@
       "owners": [
         "London Tamil Media Ltd"
       ]
+    },
+    {
+      "id": "IBMSoulTV.gn",
+      "name": "IBM Soul TV",
+      "logo": null,
+      "url": "https://playtv4k.live/live/ibmsoultv/index.m3u8",
+      "country": "Guinea",
+      "countryCode": "GN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "peliculas",
+      "categories": [
+        "Películas"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
     },
     {
       "id": "IBNTV.tz",
@@ -90322,26 +90337,6 @@
       "owners": []
     },
     {
-      "id": "La5.it",
-      "name": "La5",
-      "logo": null,
-      "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ka)/index.m3u8",
-      "country": "Italy",
-      "countryCode": "IT",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "MFE - MediaForEurope"
-      ]
-    },
-    {
       "id": "LA7.it",
       "name": "LA7",
       "logo": null,
@@ -95681,6 +95676,26 @@
       "network": null,
       "owners": [
         "Antenna Entertainment"
+      ]
+    },
+    {
+      "id": "MagicaTv.ec",
+      "name": "Magica Tv",
+      "logo": null,
+      "url": "https://magicatv.4pu.com/hls/stream.m3u8",
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "JUMACUESMEDIA"
       ]
     },
     {
@@ -103606,7 +103621,47 @@
       "id": "MoozDance.ro",
       "name": "Mooz Dance",
       "logo": null,
-      "url": "https://meta.vcdn.biz/bb45aeed3156b62f01b6ca222920d46b_megogo/live/hls/b/700_2500/u_sid/0/o/183161921/rsid/20877e0c-fb47-4c47-a29d-19fadadbccb7/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8",
+      "url": "http://91.235.165.117:8001/play/a07s/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Música"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Cristinal Popa and Ionut Samoila"
+      ]
+    },
+    {
+      "id": "MoozHits.ro",
+      "name": "Mooz Hits",
+      "logo": null,
+      "url": "http://91.235.165.117:8001/play/a06g/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Música"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Cristinal Popa and Ionut Samoila"
+      ]
+    },
+    {
+      "id": "MoozRo.ro",
+      "name": "Mooz Ro!",
+      "logo": null,
+      "url": "http://91.235.165.117:8001/play/a06f/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -112667,7 +112722,7 @@
       "id": "NHLAntenaPlay.ro",
       "name": "NHL AntenaPlay",
       "logo": null,
-      "url": "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
+      "url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -121338,7 +121393,7 @@
         "General"
       ],
       "altNames": [
-        "Ош Пирим"
+        "Ош Пири��"
       ],
       "network": null,
       "owners": [
@@ -139405,7 +139460,7 @@
       "id": "RadioRomaniaIasi.ro",
       "name": "Radio Romania Iasi",
       "logo": null,
-      "url": "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8",
+      "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -139427,7 +139482,7 @@
       "id": "RadioRomaniaOlteniaCraiova.ro",
       "name": "Radio Romania Oltenia-Craiova",
       "logo": null,
-      "url": "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8",
+      "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -139471,7 +139526,7 @@
       "id": "RadioRomaniaTarguMures.ro",
       "name": "Radio Romania Targu Mures",
       "logo": null,
-      "url": "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8",
+      "url": "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -141245,7 +141300,7 @@
       "id": "RajdhaniTV.bd",
       "name": "Rajdhani TV",
       "logo": null,
-      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
+      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8",
       "country": "Bangladesh",
       "countryCode": "BD",
       "language_primary": null,
@@ -141762,24 +141817,6 @@
       "section": "general",
       "categories": [
         "Entretenimiento"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "RAZ3.ua",
-      "name": "RAZ 3",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=180&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g2NS90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDcxMDcwMCZzdD1MXzZYc2M4elNra3RCaWYyVzU1dWF3",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
       ],
       "altNames": [],
       "network": null,
@@ -155186,7 +155223,7 @@
       "id": "ShopOnTV.ro",
       "name": "Shop On TV",
       "logo": null,
-      "url": "https://vs2131.vcdn.biz/07f4d8c8729f786dd1bb07d0512b71eb_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/f5e3c4b1-6357-466d-bf95-eb6bc5453333/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.160*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8",
+      "url": "https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -158479,27 +158516,6 @@
       "owners": [
         "Studio Pilot"
       ]
-    },
-    {
-      "id": "SoncePlus.ua",
-      "name": "Sonce+",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4xMjIuMTI1LjIzOjcwMDAvY2g0My90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTU3LjEyOC4yMzYuMjIzJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1NTE0NiZzdD02SC1HSlEtemw4X1NCQjMzRjVLTUpn",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [
-        "Сонце+",
-        "Sun+"
-      ],
-      "network": null,
-      "owners": []
     },
     {
       "id": "SoneriCinema.in",
@@ -192917,6 +192933,24 @@
       "owners": []
     },
     {
+      "id": "UTravel.ua",
+      "name": "U Travel",
+      "logo": null,
+      "url": "http://194.213.121.1:4321/udp/228.0.0.42:1234",
+      "country": "Ukraine",
+      "countryCode": "UA",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Viajes"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "UAlibi.uk",
       "name": "U&Alibi",
       "logo": null,
@@ -197260,26 +197294,6 @@
       ]
     },
     {
-      "id": "ViasatHistory.ua",
-      "name": "Viasat History",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=78&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODYvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTM0ODYmc3Q9MVprUlhpb2xfODRPc2RMR2R0VDNzQQ==",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "Documentales"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Viasat Ukraine"
-      ]
-    },
-    {
       "id": "ViasatKino.ro",
       "name": "Viasat Kino",
       "logo": null,
@@ -197313,73 +197327,6 @@
       ],
       "altNames": [
         "TV1000 East"
-      ],
-      "network": null,
-      "owners": [
-        "Viasat Ukraine"
-      ]
-    },
-    {
-      "id": "ViasatKinoAction.ua",
-      "name": "Viasat Kino Action",
-      "logo": null,
-      "url": "http://dtv.vol.net.ua/Viasat_Kino_Action_HD/index.m3u8",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [
-        "TV1000 Action East"
-      ],
-      "network": null,
-      "owners": [
-        "Viasat Ukraine"
-      ]
-    },
-    {
-      "id": "ViasatKinoComedy.ua",
-      "name": "Viasat Kino Comedy",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ==",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas",
-        "Comedia"
-      ],
-      "altNames": [
-        "ViP Comedy East"
-      ],
-      "network": null,
-      "owners": [
-        "Viasat Ukraine"
-      ]
-    },
-    {
-      "id": "ViasatKinoWorld.ua",
-      "name": "Viasat Kino World",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ==",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas"
-      ],
-      "altNames": [
-        "TV1000 World Kino"
       ],
       "network": null,
       "owners": [
@@ -197461,47 +197408,6 @@
       "altNames": [],
       "network": null,
       "owners": []
-    },
-    {
-      "id": "ViasatNature.ua",
-      "name": "Viasat Nature",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=77&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTMxMTAmc3Q9dTZrbUNadl9LWlpqMllkWVJRbDVBdw==",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "general",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Viasat Ukraine"
-      ]
-    },
-    {
-      "id": "ViasatSerial.ua",
-      "name": "Viasat Serial",
-      "logo": null,
-      "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw==",
-      "country": "Ukraine",
-      "countryCode": "UA",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "peliculas",
-      "categories": [
-        "Películas",
-        "Series"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Viasat World"
-      ]
     },
     {
       "id": "ViasatTrueCrime.pl",
@@ -207972,7 +207878,7 @@
     {
       "id": "peliculas",
       "name": "Películas",
-      "count": 622
+      "count": 616
     },
     {
       "id": "series",
@@ -207982,36 +207888,36 @@
     {
       "id": "infantil",
       "name": "Infantil",
-      "count": 444
+      "count": 443
     },
     {
       "id": "español",
       "name": "Español",
-      "count": 1858
+      "count": 1859
     },
     {
       "id": "general",
       "name": "General",
-      "count": 6748
+      "count": 6750
     }
   ],
   "stats": {
-    "total": 32077,
-    "withStreams": 10525,
-    "spanish": 1997,
+    "total": 32079,
+    "withStreams": 10521,
+    "spanish": 1998,
     "adult": 78,
     "bySection": {
-      "peliculas": 622,
-      "general": 6748,
-      "español": 1858,
-      "infantil": 444,
+      "peliculas": 616,
+      "general": 6750,
+      "español": 1859,
+      "infantil": 443,
       "series": 328,
       "deportes": 447
     },
     "topCountries": [
       {
         "code": "US",
-        "count": 1658,
+        "count": 1657,
         "name": "United States"
       },
       {
@@ -208031,7 +207937,7 @@
       },
       {
         "code": "IT",
-        "count": 288,
+        "count": 287,
         "name": "Italy"
       },
       {
@@ -208051,16 +207957,16 @@
       },
       {
         "code": "RO",
-        "count": 217,
+        "count": 219,
         "name": "Romania"
       },
       {
         "code": "FR",
-        "count": 208,
+        "count": 209,
         "name": "France"
       }
     ]
   },
-  "lastUpdated": "2026-12-02T18:36:26.914Z",
+  "lastUpdated": "2026-12-03T22:20:43.133Z",
   "source": "orion-stream"
 }
