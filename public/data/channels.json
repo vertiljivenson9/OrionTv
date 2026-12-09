@@ -7660,6 +7660,28 @@
       "owners": []
     },
     {
+      "id": "AhlouSunnahTV.sn",
+      "name": "Ahlou Sunnah TV",
+      "logo": null,
+      "url": "https://tv.sunnahmediagroupe.com/index.m3u8",
+      "country": "Senegal",
+      "countryCode": "SN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Religioso"
+      ],
+      "altNames": [
+        "Sunnah Media Groupe"
+      ],
+      "network": "Sunnah.Media.Groupe",
+      "owners": [
+        "Sunnah-Media-Groupe"
+      ]
+    },
+    {
       "id": "AhlulbaytTV.uk",
       "name": "Ahlulbayt TV",
       "logo": null,
@@ -17856,24 +17878,6 @@
       "owners": []
     },
     {
-      "id": "AustralTV.ec",
-      "name": "Austral TV",
-      "logo": null,
-      "url": "https://stmv3.voxtvhd.com.br/australtv/australtv/playlist.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "AutenticHistory.de",
       "name": "Autentic History",
       "logo": null,
@@ -22483,7 +22487,7 @@
       "id": "BelsatTV.pl",
       "name": "Belsat TV",
       "logo": null,
-      "url": "https://iptv.prosto.tv/ch171/index.m3u8",
+      "url": "http://138.201.201.47/playlist.php?id=belsattv",
       "country": "Poland",
       "countryCode": "PL",
       "language_primary": null,
@@ -26682,7 +26686,7 @@
       "id": "BRIDGEClassic.ru",
       "name": "BRIDGE Classic",
       "logo": null,
-      "url": "http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8",
+      "url": "https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -26743,7 +26747,7 @@
       "id": "BRIDGEHits.ru",
       "name": "BRIDGE Hits",
       "logo": null,
-      "url": "http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8",
+      "url": "http://31.148.48.15/Bridge_TV_Dance/index.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -33558,6 +33562,24 @@
       "owners": []
     },
     {
+      "id": "CanalSur.ec",
+      "name": "Canal Sur",
+      "logo": null,
+      "url": "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8",
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "CanalSur2.es",
       "name": "Canal Sur 2",
       "logo": null,
@@ -37497,6 +37519,29 @@
       ],
       "network": null,
       "owners": []
+    },
+    {
+      "id": "CelebTVUK.uk",
+      "name": "Celeb TV UK",
+      "logo": null,
+      "url": "https://tv.phil.rocks/live/stream.m3u8",
+      "country": "United Kingdom",
+      "countryCode": "UK",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Música",
+        "Entretenimiento"
+      ],
+      "altNames": [
+        "CelebTV UK"
+      ],
+      "network": null,
+      "owners": [
+        "Phil Wilson"
+      ]
     },
     {
       "id": "CelebesTV.id",
@@ -43838,6 +43883,24 @@
       ]
     },
     {
+      "id": "CNCCajamarca.pe",
+      "name": "CNC Cajamarca",
+      "logo": null,
+      "url": "https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8",
+      "country": "Peru",
+      "countryCode": "PE",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "CNCMedellin.co",
       "name": "CNC Medellin",
       "logo": null,
@@ -47808,24 +47871,6 @@
         "Beta Film GmbH",
         "Curiosity Stream Inc."
       ]
-    },
-    {
-      "id": "CuriquingueTV.ec",
-      "name": "Curiquingue TV",
-      "logo": null,
-      "url": "https://video2.lhdserver.es/pjtv/live.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "CurrentTimeTV.cz",
@@ -51825,10 +51870,50 @@
       ]
     },
     {
+      "id": "DigiSport1.ro",
+      "name": "Digi Sport 1",
+      "logo": null,
+      "url": "http://92.83.151.161:8808/play/a041/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "RCS & RDS"
+      ]
+    },
+    {
+      "id": "DigiSport2.ro",
+      "name": "Digi Sport 2",
+      "logo": null,
+      "url": "http://92.83.151.161:8808/play/a046/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "RCS & RDS"
+      ]
+    },
+    {
       "id": "DigiSport3.ro",
       "name": "Digi Sport 3",
       "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm",
+      "url": "http://92.83.151.161:8808/play/a048/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -51848,7 +51933,7 @@
       "id": "DigiSport4.ro",
       "name": "Digi Sport 4",
       "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm",
+      "url": "http://92.83.151.161:8808/play/a04d/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -53150,6 +53235,28 @@
       "altNames": [],
       "network": null,
       "owners": []
+    },
+    {
+      "id": "Diva.ro",
+      "name": "Diva",
+      "logo": null,
+      "url": "http://92.83.151.161:8808/play/a052/index.m3u8",
+      "country": "Romania",
+      "countryCode": "RO",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [
+        "Diva România"
+      ],
+      "network": null,
+      "owners": [
+        "NBCUniversal International Networks"
+      ]
     },
     {
       "id": "DivyaBhajan.in",
@@ -56874,10 +56981,28 @@
       "owners": []
     },
     {
+      "id": "EcuaStereoRadioTV.ec",
+      "name": "Ecua Stereo Radio TV",
+      "logo": null,
+      "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "Música"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "EcuadorTV.ec",
       "name": "Ecuador TV",
       "logo": null,
-      "url": "http://45.224.97.181:9999/EcuadorTV/index.m3u8",
+      "url": "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
       "country": "Ecuador",
       "countryCode": "EC",
       "language_primary": "Español",
@@ -57783,24 +57908,6 @@
       "owners": [
         "Grupo America"
       ]
-    },
-    {
-      "id": "ElSolNetworkTV.ec",
-      "name": "El Sol Network TV",
-      "logo": null,
-      "url": "https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "Música"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "ElSonorense.mx",
@@ -65300,7 +65407,7 @@
       "id": "FoodNetwork.ro",
       "name": "Food Network",
       "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8",
+      "url": "http://92.83.151.161:8808/play/a050/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -65533,42 +65640,6 @@
       "section": "general",
       "categories": [
         "Noticias"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "Formula1AntenaPlay.ro",
-      "name": "Formula 1 AntenaPlay",
-      "logo": null,
-      "url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8",
-      "country": "Romania",
-      "countryCode": "RO",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "Formula2AntenaPlay.ro",
-      "name": "Formula 2 AntenaPlay",
-      "logo": null,
-      "url": "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8",
-      "country": "Romania",
-      "countryCode": "RO",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
       ],
       "altNames": [],
       "network": null,
@@ -67464,7 +67535,7 @@
       "id": "Gamavision.ec",
       "name": "Gamavision",
       "logo": null,
-      "url": "http://45.224.97.181:9999/Gamavision/index.m3u8",
+      "url": "http://181.78.211.244:8000/play/a0a2/index.m3u8",
       "country": "Ecuador",
       "countryCode": "EC",
       "language_primary": "Español",
@@ -79374,24 +79445,6 @@
       "owners": []
     },
     {
-      "id": "ImperioTVCanal6.ec",
-      "name": "Imperio TV Canal 6",
-      "logo": null,
-      "url": "https://live21.bozztv.com/akamaissh101/ssh101/imperiotvcanal6/playlist.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "ImpossibleQuizShow.us",
       "name": "Impossible Quiz Show",
       "logo": null,
@@ -86731,7 +86784,7 @@
       "id": "KBSWorld.kr",
       "name": "KBS World",
       "logo": null,
-      "url": "https://stream8.cinerama.uz/1448/playlist.m3u8",
+      "url": "http://31.148.48.15/KBS_World/index.m3u8",
       "country": "South Korea",
       "countryCode": "KR",
       "language_primary": null,
@@ -86808,24 +86861,6 @@
       "section": "general",
       "categories": [
         "Educación"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "KCHTV.ec",
-      "name": "KCHTV",
-      "logo": null,
-      "url": "http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
       ],
       "altNames": [],
       "network": null,
@@ -96570,6 +96605,24 @@
       "owners": []
     },
     {
+      "id": "MaEzerSemayTV.us",
+      "name": "MaEzer Semay TV",
+      "logo": null,
+      "url": "https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8",
+      "country": "United States",
+      "countryCode": "US",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Religioso"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "MagellanTVNow.us",
       "name": "MagellanTV Now",
       "logo": null,
@@ -97094,26 +97147,6 @@
       ],
       "altNames": [],
       "network": "Maincast",
-      "owners": []
-    },
-    {
-      "id": "MajestadTelevision.ec",
-      "name": "Majestad Television",
-      "logo": null,
-      "url": "https://videoserver.tmcreativos.com:19360/majestadtv/majestadtv.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [
-        "Majestad Televisión"
-      ],
-      "network": null,
       "owners": []
     },
     {
@@ -98486,6 +98519,27 @@
       ],
       "altNames": [
         "Más FM"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "MasNetworkTelevision.ve",
+      "name": "Mas Network Television",
+      "logo": null,
+      "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
+      "country": "Venezuela",
+      "countryCode": "VE",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "Entretenimiento",
+        "Música"
+      ],
+      "altNames": [
+        "Mas Network TV"
       ],
       "network": null,
       "owners": []
@@ -100834,6 +100888,24 @@
       ]
     },
     {
+      "id": "MediavisionTV.in",
+      "name": "Mediavision TV",
+      "logo": null,
+      "url": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8",
+      "country": "India",
+      "countryCode": "IN",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "MediBizTV.in",
       "name": "MediBizTV",
       "logo": null,
@@ -101330,7 +101402,7 @@
       "id": "MEGOGOSport.ua",
       "name": "MEGOGO Sport",
       "logo": null,
-      "url": "http://5.188.159.128:8070/megogo_sport/index.m3u8",
+      "url": "http://194.213.121.1:4321/udp/228.0.0.19:1234",
       "country": "Ukraine",
       "countryCode": "UA",
       "language_primary": null,
@@ -101445,24 +101517,6 @@
       "altNames": [
         "قناة مكملين"
       ],
-      "network": null,
-      "owners": []
-    },
-    {
-      "id": "MelRadioTV.ec",
-      "name": "Mel Radio TV",
-      "logo": null,
-      "url": "https://eu1.servers10.com:8081/8334/index.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "Entretenimiento"
-      ],
-      "altNames": [],
       "network": null,
       "owners": []
     },
@@ -109951,7 +110005,7 @@
       "id": "NationalGeographic.ro",
       "name": "National Geographic",
       "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8",
+      "url": "http://92.83.151.161:8808/play/a042/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -113635,7 +113689,7 @@
       "id": "NHLAntenaPlay.ro",
       "name": "NHL AntenaPlay",
       "logo": null,
-      "url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
+      "url": "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -115817,6 +115871,26 @@
       ]
     },
     {
+      "id": "Nortvision.ec",
+      "name": "Nortvision",
+      "logo": null,
+      "url": "https://server.asilivehd.com/live/nortvisi.m3u8",
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Nortvisión"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "NosIslaTV.aw",
       "name": "Nos Isla TV",
       "logo": null,
@@ -117770,7 +117844,7 @@
       "id": "NTVMir.ru",
       "name": "NTV Mir",
       "logo": null,
-      "url": "http://5.188.159.128:8070/ntvmir_TV/index.m3u8",
+      "url": "https://streaming.thestream.cyou/live/213.m3u8",
       "country": "Russia",
       "countryCode": "RU",
       "language_primary": null,
@@ -121987,7 +122061,7 @@
       "id": "OromarTV.ec",
       "name": "Oromar TV",
       "logo": null,
-      "url": "http://45.224.97.181:9999/Oromar/index.m3u8",
+      "url": "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8",
       "country": "Ecuador",
       "countryCode": "EC",
       "language_primary": "Español",
@@ -134968,7 +135042,7 @@
       "id": "PrimaSport1.ro",
       "name": "Prima Sport 1",
       "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk1%2Fusergenrx0cir27aq-got.htm",
+      "url": "http://91.235.165.117:8001/play/a07x/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -134994,7 +135068,7 @@
       "id": "PrimaSport2.ro",
       "name": "Prima Sport 2",
       "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk2%2Fusergenrnd0clv03fyt-got.htm",
+      "url": "http://91.235.165.117:8001/play/a07y/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -135019,7 +135093,7 @@
       "id": "PrimaSport3.ro",
       "name": "Prima Sport 3",
       "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Firon1.xn--x2rw19a.space%2Fpuk3%2Fusergenrx4t0l8sybkr-got.htm",
+      "url": "http://91.235.165.117:8001/play/a07z/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -135060,26 +135134,6 @@
       ]
     },
     {
-      "id": "PrimaSport5.ro",
-      "name": "Prima Sport 5",
-      "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm",
-      "country": "Romania",
-      "countryCode": "RO",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Clever Group"
-      ]
-    },
-    {
       "id": "PrimaSportCzechia.cz",
       "name": "Prima Sport Czechia",
       "logo": null,
@@ -135097,50 +135151,6 @@
       "network": null,
       "owners": [
         "FTV Prima"
-      ]
-    },
-    {
-      "id": "PrimaSportPPV1.ro",
-      "name": "Prima Sport PPV 1",
-      "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki1%2Fusergendx6kal0r2bsm-got.htm",
-      "country": "Romania",
-      "countryCode": "RO",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [
-        "LookSport PPV 1"
-      ],
-      "network": "Clever Group",
-      "owners": [
-        "Clever Group"
-      ]
-    },
-    {
-      "id": "PrimaSportPPV2.ro",
-      "name": "Prima Sport PPV 2",
-      "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuki2%2Fusergendxpk2s6utg0l-got.htm",
-      "country": "Romania",
-      "countryCode": "RO",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [
-        "LookSport PPV 2"
-      ],
-      "network": "Clever Group",
-      "owners": [
-        "Clever Group"
       ]
     },
     {
@@ -140034,6 +140044,24 @@
       ]
     },
     {
+      "id": "RadioOnlineEC.ec",
+      "name": "Radio Online EC",
+      "logo": null,
+      "url": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "Música"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "RadioPanoramica.cl",
       "name": "Radio Panoramica",
       "logo": null,
@@ -140172,6 +140200,24 @@
       "section": "español",
       "categories": [
         "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "RadioRocafuerteTV.ec",
+      "name": "Radio Rocafuerte TV",
+      "logo": null,
+      "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "Música"
       ],
       "altNames": [],
       "network": null,
@@ -145325,6 +145371,28 @@
       ]
     },
     {
+      "id": "RiahTV.us",
+      "name": "Riah TV",
+      "logo": null,
+      "url": "https://tv.riahstudio.com/live.m3u8",
+      "country": "United States",
+      "countryCode": "US",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "peliculas",
+      "categories": [
+        "Comedia",
+        "Clásico",
+        "Películas"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Riah Studio"
+      ]
+    },
+    {
       "id": "RialTV.cl",
       "name": "Rial TV",
       "logo": null,
@@ -148509,7 +148577,7 @@
       "id": "RTS.ec",
       "name": "RTS",
       "logo": null,
-      "url": "http://45.171.108.253:8888/RTS/index.m3u8",
+      "url": "http://157.100.248.242:8080/RTSHD/index.m3u8",
       "country": "Ecuador",
       "countryCode": "EC",
       "language_primary": "Español",
@@ -148764,7 +148832,7 @@
       "id": "RTU.ec",
       "name": "RTU",
       "logo": null,
-      "url": "http://45.224.97.181:9999/RTU/index.m3u8",
+      "url": "https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=",
       "country": "Ecuador",
       "countryCode": "EC",
       "language_primary": "Español",
@@ -164346,6 +164414,26 @@
       "owners": []
     },
     {
+      "id": "Sud1ere.fr",
+      "name": "Sud1ere",
+      "logo": null,
+      "url": "https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8",
+      "country": "France",
+      "countryCode": "FR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "Sud1ère"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "SudanTV.sd",
       "name": "Sudan TV",
       "logo": null,
@@ -165833,7 +165921,7 @@
       "altNames": [
         "Суспільне. Київ",
         "UΛ: Киев",
-        "КД��ТРК",
+        "КДРТРК",
         "Центральный Канал"
       ],
       "network": null,
@@ -168608,7 +168696,7 @@
       "id": "TCTelevision.ec",
       "name": "TC Television",
       "logo": null,
-      "url": "http://45.224.97.181:9999/TC/index.m3u8",
+      "url": "http://177.234.218.66:8084/play/a089/index.m3u8",
       "country": "Ecuador",
       "countryCode": "EC",
       "language_primary": "Español",
@@ -170104,7 +170192,7 @@
       "id": "Teleamazonas.ec",
       "name": "Teleamazonas",
       "logo": null,
-      "url": "http://45.171.108.253:8888/TELEAMAZONAS/index.m3u8",
+      "url": "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
       "country": "Ecuador",
       "countryCode": "EC",
       "language_primary": "Español",
@@ -170777,24 +170865,6 @@
       "owners": [
         "Republica Dominicana"
       ]
-    },
-    {
-      "id": "Telecosta.ec",
-      "name": "Telecosta",
-      "logo": null,
-      "url": "https://telecosta.botlife.app/memfs/6ba9dc9a-aff4-4e4e-9466-a9f0c714b60b.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
     },
     {
       "id": "Telecosta.gt",
@@ -183247,24 +183317,6 @@
       "owners": []
     },
     {
-      "id": "TVCisne.ec",
-      "name": "TV Cisne",
-      "logo": null,
-      "url": "https://video2.lhdserver.es/tvcisne/live.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "TVClube.br",
       "name": "TV Clube",
       "logo": null,
@@ -189763,7 +189815,7 @@
       "id": "TVC.ec",
       "name": "TVC",
       "logo": null,
-      "url": "http://45.224.97.181:9999/TVC/index.m3u8",
+      "url": "http://157.100.248.242:8080/TVCHD/index.m3u8",
       "country": "Ecuador",
       "countryCode": "EC",
       "language_primary": "Español",
@@ -190398,6 +190450,26 @@
       "name": "TVGE",
       "logo": null,
       "url": "http://rtmp.ott.mx1.com/tvge1/tvge1/playlist.m3u8",
+      "country": "Equatorial Guinea",
+      "countryCode": "GQ",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "español",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Gobierno de Guinea Ecuatorial"
+      ]
+    },
+    {
+      "id": "TVGEInternacional.gq",
+      "name": "TVGE Internacional",
+      "logo": null,
+      "url": "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8",
       "country": "Equatorial Guinea",
       "countryCode": "GQ",
       "language_primary": "Español",
@@ -191953,7 +192025,7 @@
       "id": "TVR1.ro",
       "name": "TVR 1",
       "logo": null,
-      "url": "https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8",
+      "url": "https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -191978,7 +192050,7 @@
       "id": "TVR2.ro",
       "name": "TVR 2",
       "logo": null,
-      "url": "https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8",
+      "url": "https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -192000,7 +192072,7 @@
       "id": "TVR3.ro",
       "name": "TVR 3",
       "logo": null,
-      "url": "https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8",
+      "url": "https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -193848,26 +193920,6 @@
       "owners": [
         "Media 23 SpA",
         "PUCV Multimedios SpA"
-      ]
-    },
-    {
-      "id": "UDAR.ru",
-      "name": "UDAR",
-      "logo": null,
-      "url": "http://5.188.159.128:8070/udar/index.m3u8",
-      "country": "Russia",
-      "countryCode": "RU",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "deportes",
-      "categories": [
-        "Deportes"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": [
-        "Media Telecom"
       ]
     },
     {
@@ -195732,7 +195784,7 @@
       "id": "UTV.ro",
       "name": "UTV",
       "logo": null,
-      "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8",
+      "url": "http://92.83.151.161:8808/play/a054/index.m3u8",
       "country": "Romania",
       "countryCode": "RO",
       "language_primary": null,
@@ -199254,24 +199306,6 @@
       "owners": []
     },
     {
-      "id": "VitoTVO.ec",
-      "name": "VitoTVO",
-      "logo": null,
-      "url": "http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8",
-      "country": "Ecuador",
-      "countryCode": "EC",
-      "language_primary": "Español",
-      "is_spanish": true,
-      "is_adult": false,
-      "section": "español",
-      "categories": [
-        "General"
-      ],
-      "altNames": [],
-      "network": null,
-      "owners": []
-    },
-    {
       "id": "VitrinaTV.ru",
       "name": "Vitrina TV",
       "logo": null,
@@ -200786,6 +200820,24 @@
       "owners": []
     },
     {
+      "id": "WSport.za",
+      "name": "W-Sport",
+      "logo": null,
+      "url": "http://88.212.7.14/live/wsport_atk/index.m3u8",
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "W14DKD141.us",
       "name": "W14DK-D 14.1",
       "logo": null,
@@ -201591,6 +201643,26 @@
         "General"
       ],
       "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "WBCTV.kr",
+      "name": "WBC TV",
+      "logo": null,
+      "url": "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8",
+      "country": "South Korea",
+      "countryCode": "KR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "복지TV"
+      ],
       "network": null,
       "owners": []
     },
@@ -208388,12 +208460,12 @@
     {
       "id": "deportes",
       "name": "Deportes",
-      "count": 438
+      "count": 435
     },
     {
       "id": "peliculas",
       "name": "Películas",
-      "count": 621
+      "count": 622
     },
     {
       "id": "series",
@@ -208408,41 +208480,41 @@
     {
       "id": "español",
       "name": "Español",
-      "count": 1888
+      "count": 1886
     },
     {
       "id": "general",
       "name": "General",
-      "count": 6746
+      "count": 6753
     }
   ],
   "stats": {
-    "total": 32140,
-    "withStreams": 10545,
-    "spanish": 2031,
+    "total": 32147,
+    "withStreams": 10548,
+    "spanish": 2029,
     "adult": 78,
     "bySection": {
-      "peliculas": 621,
-      "general": 6746,
-      "español": 1888,
+      "peliculas": 622,
+      "general": 6753,
+      "español": 1886,
       "infantil": 450,
       "series": 324,
-      "deportes": 438
+      "deportes": 435
     },
     "topCountries": [
       {
         "code": "US",
-        "count": 1676,
+        "count": 1678,
         "name": "United States"
       },
       {
         "code": "IN",
-        "count": 785,
+        "count": 786,
         "name": "India"
       },
       {
         "code": "RU",
-        "count": 461,
+        "count": 460,
         "name": "Russia"
       },
       {
@@ -208472,16 +208544,16 @@
       },
       {
         "code": "RO",
-        "count": 222,
+        "count": 220,
         "name": "Romania"
       },
       {
         "code": "FR",
-        "count": 207,
+        "count": 208,
         "name": "France"
       }
     ]
   },
-  "lastUpdated": "2026-12-08T08:41:54.843Z",
+  "lastUpdated": "2026-12-09T08:01:18.041Z",
   "source": "orion-stream"
 }
