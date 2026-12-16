@@ -215,7 +215,7 @@
         "General"
       ],
       "altNames": [
-        "1+1 Марафон"
+        "1+1 Ма��афон"
       ],
       "network": null,
       "owners": [
@@ -11970,6 +11970,24 @@
       ]
     },
     {
+      "id": "AmericaSports.ar",
+      "name": "America Sports",
+      "logo": null,
+      "url": "http://200.50.155.180:8010/play/a0h0d/index.m3u8",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "deportes",
+      "categories": [
+        "Deportes"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "AmericaTelevision.pe",
       "name": "America Television",
       "logo": null,
@@ -13002,6 +13020,28 @@
       ]
     },
     {
+      "id": "AnimalPlanet.br",
+      "name": "Animal Planet",
+      "logo": null,
+      "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
+      "country": "Brazil",
+      "countryCode": "BR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Documentales"
+      ],
+      "altNames": [
+        "Animal Planet Brasil"
+      ],
+      "network": null,
+      "owners": [
+        "Skydance Corporation"
+      ]
+    },
+    {
       "id": "AnimalPlanet.cz",
       "name": "Animal Planet",
       "logo": null,
@@ -13057,6 +13097,26 @@
       ],
       "altNames": [],
       "network": null,
+      "owners": [
+        "Skydance Corporation"
+      ]
+    },
+    {
+      "id": "AnimalPlanetEurope.uk",
+      "name": "Animal Planet Europe",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8",
+      "country": "United Kingdom",
+      "countryCode": "UK",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Documentales"
+      ],
+      "altNames": [],
+      "network": "Skydance EMEA",
       "owners": [
         "Skydance Corporation"
       ]
@@ -24809,9 +24869,9 @@
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
-      "section": "general",
+      "section": "deportes",
       "categories": [
-        "General"
+        "Deportes"
       ],
       "altNames": [],
       "network": null,
@@ -41562,6 +41622,24 @@
       ]
     },
     {
+      "id": "CineAr.ar",
+      "name": "Cine.Ar",
+      "logo": null,
+      "url": "http://200.50.155.180:8010/play/a0h12/index.m3u8",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "language_primary": "Español",
+      "is_spanish": true,
+      "is_adult": false,
+      "section": "peliculas",
+      "categories": [
+        "Películas"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "cinebox.bg",
       "name": "cine.box",
       "logo": null,
@@ -54402,6 +54480,66 @@
       ]
     },
     {
+      "id": "DMAX.uk",
+      "name": "DMAX",
+      "logo": null,
+      "url": "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8",
+      "country": "United Kingdom",
+      "countryCode": "UK",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Estilo de Vida"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Skydance Corporation"
+      ]
+    },
+    {
+      "id": "DMC.eg",
+      "name": "DMC",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
+      "country": "Egypt",
+      "countryCode": "EG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "دي ام سي"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "DMCDrama.eg",
+      "name": "DMC Drama",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
+      "country": "Egypt",
+      "countryCode": "EG",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "series",
+      "categories": [
+        "Series"
+      ],
+      "altNames": [
+        "دي ام سي دراما"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "DMF.de",
       "name": "DMF",
       "logo": null,
@@ -58183,6 +58321,28 @@
       "network": null,
       "owners": [
         "AMC Global Media"
+      ]
+    },
+    {
+      "id": "ElHayatTV.dz",
+      "name": "El Hayat TV",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8",
+      "country": "Algeria",
+      "countryCode": "DZ",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "قناة الحياة"
+      ],
+      "network": null,
+      "owners": [
+        "Hannachi Habet"
       ]
     },
     {
@@ -74014,9 +74174,9 @@
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
-      "section": "general",
+      "section": "peliculas",
       "categories": [
-        "General"
+        "Películas"
       ],
       "altNames": [
         "HBO 3 Polska",
@@ -74037,9 +74197,9 @@
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
-      "section": "general",
+      "section": "peliculas",
       "categories": [
-        "General"
+        "Películas"
       ],
       "altNames": [
         "HBO Comedy"
@@ -74188,9 +74348,9 @@
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
-      "section": "general",
+      "section": "peliculas",
       "categories": [
-        "General"
+        "Películas"
       ],
       "altNames": [],
       "network": null,
@@ -74310,9 +74470,9 @@
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
-      "section": "general",
+      "section": "peliculas",
       "categories": [
-        "General"
+        "Películas"
       ],
       "altNames": [],
       "network": null,
@@ -74371,9 +74531,9 @@
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
-      "section": "general",
+      "section": "peliculas",
       "categories": [
-        "General"
+        "Películas"
       ],
       "altNames": [],
       "network": null,
@@ -80188,7 +80348,9 @@
       ],
       "altNames": [],
       "network": null,
-      "owners": []
+      "owners": [
+        "Pasteur Philippe Mamadou Karambiri"
+      ]
     },
     {
       "id": "ImpactTV.ro",
@@ -101405,7 +101567,7 @@
         "General"
       ],
       "altNames": [
-        "บริษัท อสมท จำกัด (มหาชน)"
+        "บริษ��ท อสมท จำกัด (มหาชน)"
       ],
       "network": "MCOT",
       "owners": [
@@ -123283,6 +123445,46 @@
       "owners": []
     },
     {
+      "id": "OSNFamily.ae",
+      "name": "OSN Family",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8",
+      "country": "United Arab Emirates",
+      "countryCode": "AE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Familia"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "KIPCO"
+      ]
+    },
+    {
+      "id": "OSNMezze.ae",
+      "name": "OSN Mezze",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8",
+      "country": "United Arab Emirates",
+      "countryCode": "AE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Documentales"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "KIPCO"
+      ]
+    },
+    {
       "id": "OSNMoviesAction.ae",
       "name": "OSN Movies Action",
       "logo": null,
@@ -123295,6 +123497,108 @@
       "section": "peliculas",
       "categories": [
         "Películas"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "KIPCO"
+      ]
+    },
+    {
+      "id": "OSNMoviesHollywood.ae",
+      "name": "OSN Movies Hollywood",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8",
+      "country": "United Arab Emirates",
+      "countryCode": "AE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "peliculas",
+      "categories": [
+        "Películas"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "KIPCO"
+      ]
+    },
+    {
+      "id": "OSNSeriesPrime.ae",
+      "name": "OSN Series Prime",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8",
+      "country": "United Arab Emirates",
+      "countryCode": "AE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "series",
+      "categories": [
+        "Series"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "KIPCO"
+      ]
+    },
+    {
+      "id": "OSNShowcase.ae",
+      "name": "OSN Showcase",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8",
+      "country": "United Arab Emirates",
+      "countryCode": "AE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "KIPCO"
+      ]
+    },
+    {
+      "id": "OSNYahala.ae",
+      "name": "OSN Yahala",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
+      "country": "United Arab Emirates",
+      "countryCode": "AE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Entretenimiento"
+      ],
+      "altNames": [
+        "أو أس أن ياهلا"
+      ],
+      "network": null,
+      "owners": [
+        "KIPCO"
+      ]
+    },
+    {
+      "id": "OSNYahalaBilArabi.ae",
+      "name": "OSN Yahala Bil Arabi",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8",
+      "country": "United Arab Emirates",
+      "countryCode": "AE",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
       ],
       "altNames": [],
       "network": null,
@@ -130054,7 +130358,7 @@
       ],
       "altNames": [
         "Pluto TV Ficção Científica Brazil",
-        "Pluto TV Ficção Científica"
+        "Pluto TV Ficção Cient��fica"
       ],
       "network": "Pluto TV",
       "owners": [
@@ -154583,7 +154887,7 @@
       "is_adult": false,
       "section": "general",
       "categories": [
-        "General"
+        "Religioso"
       ],
       "altNames": [],
       "network": null,
@@ -163125,6 +163429,26 @@
       "owners": []
     },
     {
+      "id": "SSBCTV.ss",
+      "name": "SSBC TV",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8",
+      "country": "South Sudan",
+      "countryCode": "SS",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "South Sudan Broadcasting Corporation"
+      ]
+    },
+    {
       "id": "StLuciePublicSchools.us",
       "name": "St Lucie Public Schools",
       "logo": null,
@@ -164111,9 +164435,9 @@
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
-      "section": "general",
+      "section": "peliculas",
       "categories": [
-        "General"
+        "Películas"
       ],
       "altNames": [],
       "network": "STARZ",
@@ -164151,9 +164475,9 @@
       "language_primary": null,
       "is_spanish": false,
       "is_adult": false,
-      "section": "general",
+      "section": "peliculas",
       "categories": [
-        "General"
+        "Películas"
       ],
       "altNames": [
         "Starz Encore Español"
@@ -169505,6 +169829,26 @@
       "owners": []
     },
     {
+      "id": "TaybaTV.sd",
+      "name": "Tayba TV",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8",
+      "country": "Sudan",
+      "countryCode": "SD",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [
+        "قناة طيبة الفضائية"
+      ],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "TBC1.tz",
       "name": "TBC1",
       "logo": null,
@@ -169889,6 +170233,26 @@
       "network": null,
       "owners": [
         "Skydance Corporation"
+      ]
+    },
+    {
+      "id": "TCMMiddleEast.us",
+      "name": "TCM Middle East",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
+      "country": "United States",
+      "countryCode": "US",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "peliculas",
+      "categories": [
+        "Películas"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": [
+        "Skydance EMEA"
       ]
     },
     {
@@ -172167,7 +172531,7 @@
       "id": "Telefe.ar",
       "name": "Telefe",
       "logo": null,
-      "url": "http://45.173.231.22:8000/play/a053/index.m3u8",
+      "url": "http://181.224.255.210:8001/play/a0q5",
       "country": "Argentina",
       "countryCode": "AR",
       "language_primary": "Español",
@@ -176475,6 +176839,24 @@
       ]
     },
     {
+      "id": "TheFilipinoChannelMiddleEast.us",
+      "name": "The Filipino Channel Middle East",
+      "logo": null,
+      "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8",
+      "country": "United States",
+      "countryCode": "US",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
       "id": "TheFirstTV.us",
       "name": "The First TV",
       "logo": null,
@@ -179606,26 +179988,6 @@
       "owners": [
         "Skydance Corporation"
       ]
-    },
-    {
-      "id": "TooncastBrasil.br",
-      "name": "Tooncast Brasil",
-      "logo": null,
-      "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
-      "country": "Brazil",
-      "countryCode": "BR",
-      "language_primary": null,
-      "is_spanish": false,
-      "is_adult": false,
-      "section": "infantil",
-      "categories": [
-        "Infantil"
-      ],
-      "altNames": [
-        "Tooncast WebTV"
-      ],
-      "network": "Grupo Classic",
-      "owners": []
     },
     {
       "id": "ToonGoggles.us",
@@ -185183,6 +185545,24 @@
       "section": "general",
       "categories": [
         "Entretenimiento"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "TVEscola.br",
+      "name": "TV Escola",
+      "logo": null,
+      "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8",
+      "country": "Brazil",
+      "countryCode": "BR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "General"
       ],
       "altNames": [],
       "network": null,
@@ -196673,6 +197053,42 @@
       "section": "español",
       "categories": [
         "General"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "UrbanDocs.br",
+      "name": "Urban Docs",
+      "logo": null,
+      "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8",
+      "country": "Brazil",
+      "countryCode": "BR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "general",
+      "categories": [
+        "Documentales"
+      ],
+      "altNames": [],
+      "network": null,
+      "owners": []
+    },
+    {
+      "id": "UrbanKids.br",
+      "name": "Urban Kids",
+      "logo": null,
+      "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
+      "country": "Brazil",
+      "countryCode": "BR",
+      "language_primary": null,
+      "is_spanish": false,
+      "is_adult": false,
+      "section": "infantil",
+      "categories": [
+        "Infantil"
       ],
       "altNames": [],
       "network": null,
@@ -209686,17 +210102,17 @@
     {
       "id": "deportes",
       "name": "Deportes",
-      "count": 451
+      "count": 453
     },
     {
       "id": "peliculas",
       "name": "Películas",
-      "count": 638
+      "count": 648
     },
     {
       "id": "series",
       "name": "Series",
-      "count": 329
+      "count": 331
     },
     {
       "id": "infantil",
@@ -209711,26 +210127,26 @@
     {
       "id": "general",
       "name": "General",
-      "count": 6755
+      "count": 6762
     }
   ],
   "stats": {
-    "total": 32244,
-    "withStreams": 10603,
-    "spanish": 2041,
+    "total": 32246,
+    "withStreams": 10624,
+    "spanish": 2043,
     "adult": 78,
     "bySection": {
-      "peliculas": 638,
-      "general": 6755,
+      "peliculas": 648,
+      "general": 6762,
       "español": 1894,
       "infantil": 458,
-      "series": 329,
-      "deportes": 451
+      "series": 331,
+      "deportes": 453
     },
     "topCountries": [
       {
         "code": "US",
-        "count": 1686,
+        "count": 1688,
         "name": "United States"
       },
       {
@@ -209755,7 +210171,7 @@
       },
       {
         "code": "BR",
-        "count": 274,
+        "count": 277,
         "name": "Brazil"
       },
       {
@@ -209780,6 +210196,6 @@
       }
     ]
   },
-  "lastUpdated": "2026-12-15T17:05:17.695Z",
+  "lastUpdated": "2026-12-16T10:20:13.998Z",
   "source": "orion-stream"
 }
